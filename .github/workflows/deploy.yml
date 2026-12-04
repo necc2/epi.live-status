@@ -60,6 +60,9 @@ jobs:
         uses: actions/upload-pages-artifact@v3
         with:
           path: dist
+          
+      - name: Wait for artifact listing
+        run: sleep 60
 
       - name: Deploy to GitHub Pages
         id: deployment
