@@ -49,7 +49,7 @@ jobs:
 
       - name: Copy website files
         run: |
-          cp index.html style.css app.js dist/
+          cp index.html style.css app.js status.json dist/
           touch dist/.nojekyll
 
       - name: Configure GitHub Pages
