@@ -268,8 +268,9 @@ async def main():
             history,
             creator,
             status,
-            checked_at
-        )
+            checked_at,
+            viewer_count
+　　　　　)
 
         log.info(
             "%s @%s",
