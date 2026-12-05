@@ -273,30 +273,7 @@ function renderViewerChart(sessions) {
 }
 
 function renderAnalytics() {
-    // 視聴者数の集計
-  const viewerSamples = sessions.flatMap(
-    session => session.viewer_samples || []
-  );
-
-  const viewerCounts = viewerSamples
-    .map(sample => Number(sample.user_count))
-    .filter(count => Number.isFinite(count));
-
-  const maxViewers = viewerCounts.length
-    ? Math.max(...viewerCounts)
-    : 0;
-
-  const averageViewers = viewerCounts.length
-    ? viewerCounts.reduce((sum, count) => sum + count, 0) / viewerCounts.length
-    : 0;
-
-  document.getElementById("stat-max-viewers").textContent =
-    viewerCounts.length ? `${maxViewers}人` : "-";
-
-  document.getElementById("stat-average-viewers").textContent =
-    viewerCounts.length
-      ? `${Math.round(averageViewers)}人`
-      : "-";
+    
   if (!selectedCreator) return;
 
   const sessions = getFilteredSessions();
@@ -327,6 +304,31 @@ function renderAnalytics() {
 
   document.getElementById("stat-longest").textContent =
     formatDuration(longestSeconds);
+
+  // 視聴者数の集計
+  const viewerSamples = sessions.flatMap(
+    session => session.viewer_samples || []
+  );
+
+  const viewerCounts = viewerSamples
+    .map(sample => Number(sample.user_count))
+    .filter(count => Number.isFinite(count));
+
+  const maxViewers = viewerCounts.length
+    ? Math.max(...viewerCounts)
+    : 0;
+
+  const averageViewers = viewerCounts.length
+    ? viewerCounts.reduce((sum, count) => sum + count, 0) / viewerCounts.length
+    : 0;
+
+  document.getElementById("stat-max-viewers").textContent =
+    viewerCounts.length ? `${maxViewers}人` : "-";
+
+  document.getElementById("stat-average-viewers").textContent =
+    viewerCounts.length
+      ? `${Math.round(averageViewers)}人`
+      : "-";
 
   // 曜日別集計（月曜日始まり）
   const weekdays = ["月", "火", "水", "木", "金", "土", "日"];
