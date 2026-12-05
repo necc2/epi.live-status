@@ -512,3 +512,20 @@ footer {
   padding: 12px;
 }
 
+.viewer-session-info {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 8px 16px;
+  width: 100%;
+}
+
+.viewer-session-info span {
+  font-size: 13px;
+  color: var(--text-muted);
+}
+
+.viewer-session-item.selected {
+  background: rgba(38, 151, 232, 0.08);
+}
