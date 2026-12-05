@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-05T11:56:32Z",
+  "updated_at": "2026-12-05T12:02:07Z",
   "creators": {
     "epi.kurusu": {
       "name": "EPI.来栖みお🐾",
@@ -205,12 +205,28 @@
     },
     "epilogue.1.0": {
       "name": "EPILOGUE -1.0",
-      "active_session": null,
+      "active_session": {
+        "started_at": "2026-12-05T12:02:05Z",
+        "viewer_samples": [
+          {
+            "checked_at": "2026-12-05T12:02:05Z",
+            "user_count": 12
+          }
+        ]
+      },
       "sessions": []
     },
     "page.1843": {
       "name": "Page.1",
-      "active_session": null,
+      "active_session": {
+        "started_at": "2026-12-05T12:02:07Z",
+        "viewer_samples": [
+          {
+            "checked_at": "2026-12-05T12:02:07Z",
+            "user_count": 12
+          }
+        ]
+      },
       "sessions": []
     }
   }
