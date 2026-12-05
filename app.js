@@ -232,6 +232,30 @@ function renderBarChart(elementId, labels, values) {
 }
 
 function renderAnalytics() {
+    // 視聴者数の集計
+  const viewerSamples = sessions.flatMap(
+    session => session.viewer_samples || []
+  );
+
+  const viewerCounts = viewerSamples
+    .map(sample => Number(sample.user_count))
+    .filter(count => Number.isFinite(count));
+
+  const maxViewers = viewerCounts.length
+    ? Math.max(...viewerCounts)
+    : 0;
+
+  const averageViewers = viewerCounts.length
+    ? viewerCounts.reduce((sum, count) => sum + count, 0) / viewerCounts.length
+    : 0;
+
+  document.getElementById("stat-max-viewers").textContent =
+    viewerCounts.length ? `${maxViewers}人` : "-";
+
+  document.getElementById("stat-average-viewers").textContent =
+    viewerCounts.length
+      ? `${Math.round(averageViewers)}人`
+      : "-";
   if (!selectedCreator) return;
 
   const sessions = getFilteredSessions();
