@@ -15,7 +15,7 @@ OUTPUT_FILE = OUTPUT_DIR / "status.json"
 
 TIMEOUT_SECONDS = 25
 MAX_CREATORS = 50
-MAX_CONCURRENT_CHECKS = 5
+MAX_CONCURRENT_CHECKS = 1
 
 logging.basicConfig(
     level=logging.INFO,
