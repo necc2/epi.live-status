@@ -345,6 +345,7 @@ function renderViewerChart(sessions) {
   `;
 }
 
+
 function renderViewerSessionList(sessions) {
   const list = document.getElementById("viewer-session-list");
   const moreButton = document.getElementById("viewer-session-more");
@@ -363,6 +364,24 @@ function renderViewerSessionList(sessions) {
   list.innerHTML = visibleSessions.map((session, index) => {
     const start = new Date(session.started_at);
     const end = new Date(session.ended_at);
+
+    const startDate = start.toLocaleDateString("ja-JP");
+    const endDate = end.toLocaleDateString("ja-JP");
+
+    const dateLabel = startDate === endDate
+      ? startDate
+      : `${startDate}〜${endDate}`;
+
+    const startTime = start.toLocaleTimeString("ja-JP", {
+      hour: "2-digit",
+      minute: "2-digit"
+    });
+
+    const endTime = end.toLocaleTimeString("ja-JP", {
+      hour: "2-digit",
+      minute: "2-digit"
+    });
+
     const samples = session.viewer_samples || [];
     const counts = samples
       .map(sample => Number(sample.user_count))
@@ -376,42 +395,41 @@ function renderViewerSessionList(sessions) {
         data-session-index="${index}"
         type="button"
       >
-        <strong>${escapeHtml(start.toLocaleDateString("ja-JP"))}</strong>
+        <strong>${escapeHtml(dateLabel)}</strong>
+        <span>${escapeHtml(startTime)}〜${escapeHtml(endTime)}</span>
         <span>
-          ${escapeHtml(start.toLocaleTimeString("ja-JP", {
-            hour: "2-digit",
-            minute: "2-digit"
-          }))}〜${escapeHtml(end.toLocaleTimeString("ja-JP", {
-            hour: "2-digit",
-            minute: "2-digit"
-          }))}
+          最大視聴者数：${max === null ? "データなし" : `${max}人`}
         </span>
-        <span>最大視聴者数：${max === null ? "データなし" : `${max}人`}</span>
       </button>
     `;
   }).join("");
 
   moreButton.hidden = sortedSessions.length <= 3;
-  moreButton.textContent = expanded ? "閉じる" : `もっと見る（残り${sortedSessions.length - 3}件）`;
-list.querySelectorAll(".viewer-session-item").forEach(button => {
-  button.onclick = () => {
-    const index = Number(button.dataset.sessionIndex);
-    const session = sortedSessions[index];
 
-    if (!session) return;
+  moreButton.textContent = expanded
+    ? "閉じる"
+    : `もっと見る（残り${Math.max(0, sortedSessions.length - 3)}件）`;
 
-    selectedViewerSession = session.started_at;
+  list.querySelectorAll(".viewer-session-item").forEach(button => {
+    button.onclick = () => {
+      const index = Number(button.dataset.sessionIndex);
+      const session = sortedSessions[index];
 
-    renderViewerChart(sessions);
-  };
-});
+      if (!session) return;
+
+      selectedViewerSession = session.started_at;
+      renderViewerChart(sessions);
+    };
+  });
+
   moreButton.onclick = () => {
-  list.dataset.expanded =
-    list.dataset.expanded === "true" ? "false" : "true";
+    list.dataset.expanded =
+      list.dataset.expanded === "true" ? "false" : "true";
 
-  renderViewerSessionList(sessions);
-};
+    renderViewerSessionList(sessions);
+  };
 }
+
 
 function renderAnalytics() {
     
