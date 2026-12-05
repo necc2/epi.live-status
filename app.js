@@ -271,6 +271,55 @@ function renderViewerChart(sessions) {
     </div>`;
   }).join("");
 }
+function renderViewerSessionList(sessions) {
+  const list = document.getElementById("viewer-session-list");
+  const moreButton = document.getElementById("viewer-session-more");
+
+  if (!list || !moreButton) return;
+
+  const sortedSessions = [...sessions].sort((a, b) =>
+    new Date(b.started_at) - new Date(a.started_at)
+  );
+
+  const expanded = list.dataset.expanded === "true";
+  const visibleSessions = expanded
+    ? sortedSessions
+    : sortedSessions.slice(0, 3);
+
+  list.innerHTML = visibleSessions.map((session, index) => {
+    const start = new Date(session.started_at);
+    const end = new Date(session.ended_at);
+    const samples = session.viewer_samples || [];
+    const counts = samples
+      .map(sample => Number(sample.user_count))
+      .filter(Number.isFinite);
+
+    const max = counts.length ? Math.max(...counts) : null;
+
+    return `
+      <button
+        class="viewer-session-item"
+        data-session-index="${index}"
+        type="button"
+      >
+        <strong>${escapeHtml(start.toLocaleDateString("ja-JP"))}</strong>
+        <span>
+          ${escapeHtml(start.toLocaleTimeString("ja-JP", {
+            hour: "2-digit",
+            minute: "2-digit"
+          }))}〜${escapeHtml(end.toLocaleTimeString("ja-JP", {
+            hour: "2-digit",
+            minute: "2-digit"
+          }))}
+        </span>
+        <span>最大視聴者数：${max === null ? "データなし" : `${max}人`}</span>
+      </button>
+    `;
+  }).join("");
+
+  moreButton.hidden = sortedSessions.length <= 3;
+  moreButton.textContent = expanded ? "閉じる" : `もっと見る（残り${sortedSessions.length - 3}件）`;
+}
 
 function renderAnalytics() {
     
