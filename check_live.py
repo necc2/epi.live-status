@@ -121,7 +121,7 @@ def save_history(history):
     temp_file.replace(HISTORY_FILE)
 
 
-def update_history(history, creator, status, checked_at):
+def update_history(history, creator, status, checked_at, viewer_count=None):
     username = creator["username"]
 
     record = history["creators"].setdefault(
@@ -138,13 +138,23 @@ def update_history(history, creator, status, checked_at):
     if status == "LIVE":
         if record["active_session"] is None:
             record["active_session"] = {
-                "started_at": checked_at
+                "started_at": checked_at,
+                "viewer_samples": []
             }
 
             log.info(
                 "配信開始を記録: @%s",
                 username
             )
+
+        active = record["active_session"]
+        samples = active.setdefault("viewer_samples", [])
+
+        if viewer_count is not None:
+            samples.append({
+                "checked_at": checked_at,
+                "user_count": viewer_count
+            })
 
     elif status == "OFFLINE":
         active = record["active_session"]
@@ -166,7 +176,8 @@ def update_history(history, creator, status, checked_at):
             record["sessions"].append({
                 "started_at": active["started_at"],
                 "ended_at": checked_at,
-                "duration_seconds": duration
+                "duration_seconds": duration,
+                "viewer_samples": active.get("viewer_samples", [])
             })
 
             record["active_session"] = None
