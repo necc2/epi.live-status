@@ -464,3 +464,27 @@ footer {
     padding: 14px;
   }
 }
+.viewer-session-item {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 5px;
+  width: 100%;
+  padding: 12px;
+  margin-bottom: 8px;
+  border: 1px solid var(--border-color);
+  border-radius: 10px;
+  background: var(--card-bg);
+  color: inherit;
+  text-align: left;
+  cursor: pointer;
+}
+
+.viewer-session-item:hover {
+  border-color: #2697e8;
+}
+
+.viewer-session-more {
+  width: 100%;
+  margin-top: 8px;
+}
