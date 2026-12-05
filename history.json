@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-05T09:56:57Z",
+  "updated_at": "2026-12-05T10:01:58Z",
   "creators": {
     "epi.kurusu": {
       "name": "EPI.来栖みお🐾",
@@ -33,10 +33,14 @@
     },
     "epi..momo": {
       "name": "EPI.Momo🦋🎮💎",
-      "active_session": {
-        "started_at": "2026-12-05T08:55:45Z"
-      },
-      "sessions": []
+      "active_session": null,
+      "sessions": [
+        {
+          "started_at": "2026-12-05T08:55:45Z",
+          "ended_at": "2026-12-05T10:01:11Z",
+          "duration_seconds": 3926
+        }
+      ]
     },
     "natsukiotowa": {
       "name": "EPI.菜月さん(仮)",
