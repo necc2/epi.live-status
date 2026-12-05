@@ -20,6 +20,7 @@ let historyData = {};
 let isLoading = false;
 let selectedCreator = null;
 let selectedPeriod = "30";
+let selectedViewerSession = null;
 
 function escapeHtml(value) {
   return String(value ?? "").replace(/[&<>"']/g, ch => ({
