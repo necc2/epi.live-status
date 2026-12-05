@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-05T11:31:52Z",
+  "updated_at": "2026-12-05T11:36:38Z",
   "creators": {
     "epi.kurusu": {
       "name": "EPI.来栖みお🐾",
@@ -8,7 +8,10 @@
     },
     "dahlia35230": {
       "name": "EPI.Dahlia🪐🩰",
-      "active_session": null,
+      "active_session": {
+        "started_at": "2026-12-05T11:35:39Z",
+        "viewer_samples": []
+      },
       "sessions": []
     },
     "suzu_ne6": {
@@ -120,32 +123,36 @@
     },
     "shion8033": {
       "name": "EPI.うたね🦥🎤",
-      "active_session": {
-        "started_at": "2026-12-05T11:06:14Z",
-        "viewer_samples": [
-          {
-            "checked_at": "2026-12-05T11:06:14Z",
-            "user_count": 0
-          },
-          {
-            "checked_at": "2026-12-05T11:11:23Z",
-            "user_count": 3
-          },
-          {
-            "checked_at": "2026-12-05T11:19:09Z",
-            "user_count": 3
-          },
-          {
-            "checked_at": "2026-12-05T11:26:16Z",
-            "user_count": 3
-          },
-          {
-            "checked_at": "2026-12-05T11:31:32Z",
-            "user_count": 3
-          }
-        ]
-      },
-      "sessions": []
+      "active_session": null,
+      "sessions": [
+        {
+          "started_at": "2026-12-05T11:06:14Z",
+          "ended_at": "2026-12-05T11:36:20Z",
+          "duration_seconds": 1806,
+          "viewer_samples": [
+            {
+              "checked_at": "2026-12-05T11:06:14Z",
+              "user_count": 0
+            },
+            {
+              "checked_at": "2026-12-05T11:11:23Z",
+              "user_count": 3
+            },
+            {
+              "checked_at": "2026-12-05T11:19:09Z",
+              "user_count": 3
+            },
+            {
+              "checked_at": "2026-12-05T11:26:16Z",
+              "user_count": 3
+            },
+            {
+              "checked_at": "2026-12-05T11:31:32Z",
+              "user_count": 3
+            }
+          ]
+        }
+      ]
     },
     "amaya.hasunose": {
       "name": "EPI.あまや🐸🥼",
