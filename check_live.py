@@ -270,7 +270,7 @@ async def main():
             status,
             checked_at,
             viewer_count
-　　　　　)
+        )
 
         log.info(
             "%s @%s",
