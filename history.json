@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-05T13:11:52Z",
+  "updated_at": "2026-12-05T13:16:37Z",
   "creators": {
     "epi.kurusu": {
       "name": "EPI.来栖みお🐾",
@@ -85,6 +85,10 @@
           {
             "checked_at": "2026-12-05T13:10:56Z",
             "user_count": 16
+          },
+          {
+            "checked_at": "2026-12-05T13:15:45Z",
+            "user_count": 17
           }
         ]
       },
@@ -113,36 +117,40 @@
     },
     "mua_bear_0710": {
       "name": "EPI.むあさん(仮)",
-      "active_session": {
-        "started_at": "2026-12-05T12:45:53Z",
-        "viewer_samples": [
-          {
-            "checked_at": "2026-12-05T12:45:53Z",
-            "user_count": 4
-          },
-          {
-            "checked_at": "2026-12-05T12:50:57Z",
-            "user_count": 5
-          },
-          {
-            "checked_at": "2026-12-05T12:55:50Z",
-            "user_count": 3
-          },
-          {
-            "checked_at": "2026-12-05T13:01:14Z",
-            "user_count": 4
-          },
-          {
-            "checked_at": "2026-12-05T13:05:57Z",
-            "user_count": 4
-          },
-          {
-            "checked_at": "2026-12-05T13:11:04Z",
-            "user_count": 3
-          }
-        ]
-      },
-      "sessions": []
+      "active_session": null,
+      "sessions": [
+        {
+          "started_at": "2026-12-05T12:45:53Z",
+          "ended_at": "2026-12-05T13:15:53Z",
+          "duration_seconds": 1800,
+          "viewer_samples": [
+            {
+              "checked_at": "2026-12-05T12:45:53Z",
+              "user_count": 4
+            },
+            {
+              "checked_at": "2026-12-05T12:50:57Z",
+              "user_count": 5
+            },
+            {
+              "checked_at": "2026-12-05T12:55:50Z",
+              "user_count": 3
+            },
+            {
+              "checked_at": "2026-12-05T13:01:14Z",
+              "user_count": 4
+            },
+            {
+              "checked_at": "2026-12-05T13:05:57Z",
+              "user_count": 4
+            },
+            {
+              "checked_at": "2026-12-05T13:11:04Z",
+              "user_count": 3
+            }
+          ]
+        }
+      ]
     },
     "n.rise0": {
       "name": "EPI.Riseさん(仮)",
