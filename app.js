@@ -230,6 +230,47 @@ function renderBarChart(elementId, labels, values) {
     </div>`;
   }).join("");
 }
+function renderViewerChart(sessions) {
+  const element = document.getElementById("viewer-chart");
+
+  const samples = sessions.flatMap(session =>
+    (session.viewer_samples || []).map(sample => ({
+      checked_at: sample.checked_at,
+      user_count: Number(sample.user_count)
+    }))
+  ).filter(sample =>
+    Number.isFinite(sample.user_count)
+  ).sort((a, b) =>
+    new Date(a.checked_at) - new Date(b.checked_at)
+  );
+
+  if (!samples.length) {
+    element.innerHTML = `
+      <p class="message">視聴者数の記録はまだありません。</p>
+    `;
+    return;
+  }
+
+  const max = Math.max(1, ...samples.map(s => s.user_count));
+
+  element.innerHTML = samples.map((sample, index) => {
+    const width = Math.max(2, sample.user_count / max * 100);
+    const time = new Date(sample.checked_at).toLocaleString("ja-JP", {
+      month: "numeric",
+      day: "numeric",
+      hour: "2-digit",
+      minute: "2-digit"
+    });
+
+    return `<div class="bar-row">
+      <span class="bar-label">${escapeHtml(time)}</span>
+      <div class="bar-track">
+        <div class="bar-fill" style="width:${width}%"></div>
+      </div>
+      <span class="bar-value">${sample.user_count}人</span>
+    </div>`;
+  }).join("");
+}
 
 function renderAnalytics() {
     // 視聴者数の集計
