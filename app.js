@@ -391,7 +391,7 @@ function renderViewerSessionList(sessions) {
 
     return `
       <button
-        class="viewer-session-item"
+        class="viewer-session-item ${session.started_at === selectedViewerSession ? "selected" : ""}"
         data-session-index="${index}"
         type="button"
       >
