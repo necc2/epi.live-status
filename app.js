@@ -376,6 +376,18 @@ function renderViewerSessionList(sessions) {
 
   moreButton.hidden = sortedSessions.length <= 3;
   moreButton.textContent = expanded ? "閉じる" : `もっと見る（残り${sortedSessions.length - 3}件）`;
+list.querySelectorAll(".viewer-session-item").forEach(button => {
+  button.onclick = () => {
+    const index = Number(button.dataset.sessionIndex);
+    const session = sortedSessions[index];
+
+    if (!session) return;
+
+    selectedViewerSession = session.started_at;
+
+    renderViewerChart(sessions);
+  };
+});
   moreButton.onclick = () => {
   list.dataset.expanded =
     list.dataset.expanded === "true" ? "false" : "true";
