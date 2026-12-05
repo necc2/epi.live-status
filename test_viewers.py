@@ -1,11 +1,9 @@
 import asyncio
-import logging
+import json
 
 from TikTokLive import TikTokLiveClient
 
 USERNAME = "epi..momo"
-
-logging.basicConfig(level=logging.INFO)
 
 async def main():
     client = TikTokLiveClient(unique_id=USERNAME)
@@ -13,17 +11,16 @@ async def main():
     print(f"@{USERNAME} のルーム情報を取得します")
 
     try:
-        room = await client.web.fetch_room_info()
-        print("ルーム情報:", room)
+        room = await client.web.fetch_room_info(unique_id=USERNAME)
 
-        if room:
-            print("視聴者数候補:")
-            for key, value in vars(room).items():
-                if any(word in key.lower() for word in ["user", "view", "watch", "count"]):
-                    print(key, "=", value)
+        print("取得成功！")
+        print(json.dumps(room, ensure_ascii=False, indent=2))
 
     except Exception as e:
         print("取得エラー:", repr(e))
+
+    finally:
+        await client.web.close()
 
 if __name__ == "__main__":
     asyncio.run(main())
