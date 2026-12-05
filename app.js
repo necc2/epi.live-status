@@ -293,6 +293,16 @@ function renderViewerChart(sessions) {
     return { x, y, sample };
   });
 
+  const maxPoint = points.find(point =>
+    point.sample.user_count === max
+  );
+
+  const maxTime = new Date(maxPoint.sample.checked_at)
+    .toLocaleTimeString("ja-JP", {
+      hour: "2-digit",
+      minute: "2-digit"
+    });
+  
   const line = points.map((point, index) =>
     `${index === 0 ? "M" : "L"} ${point.x} ${point.y}`
   ).join(" ");
