@@ -13,7 +13,7 @@ OUTPUT_DIR = ROOT / "dist"
 OUTPUT_FILE = OUTPUT_DIR / "status.json"
 TIMEOUT_SECONDS = 25
 DELAY_BETWEEN_CHECKS = 1.5
-MAX_CREATORS = 30
+MAX_CREATORS = 50
 
 logging.basicConfig(level=logging.INFO, format="%(asctime)s %(levelname)s %(message)s")
 log = logging.getLogger("ikioi")
