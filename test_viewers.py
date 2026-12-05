@@ -2,7 +2,7 @@ import asyncio
 import logging
 
 from TikTokLive import TikTokLiveClient
-from TikTokLive.events import ConnectEvent, DisconnectEvent, RoomUserSeqEvent
+from TikTokLive.events import ConnectEvent, DisconnectEvent
 
 USERNAME = "epi..momo"
 
@@ -19,10 +19,15 @@ async def on_connect(event):
     print("接続成功！")
     print("Room ID:", client.room_id)
 
+    room = client.room_info
 
-@client.on(RoomUserSeqEvent)
-async def on_viewers(event):
-    print("視聴者数情報:", event)
+    print("ルーム情報:", room)
+
+    if room:
+        print("視聴者数候補:")
+        for key, value in vars(room).items():
+            if any(word in key.lower() for word in ["user", "view", "watch", "count"]):
+                print(key, "=", value)
 
 
 @client.on(DisconnectEvent)
