@@ -64,6 +64,7 @@ jobs:
           mkdir -p dist
           cp index.html style.css app.js dist/
           touch dist/.nojekyll
+          cp history.json dist/
 
       - name: Configure GitHub Pages
         uses: actions/configure-pages@v5
