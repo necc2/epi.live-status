@@ -231,47 +231,103 @@ function renderBarChart(elementId, labels, values) {
     </div>`;
   }).join("");
 }
+
 function renderViewerChart(sessions) {
   const element = document.getElementById("viewer-chart");
 
-  const samples = sessions.flatMap(session =>
-    (session.viewer_samples || []).map(sample => ({
-      checked_at: sample.checked_at,
-      user_count: Number(sample.user_count)
-    }))
-  ).filter(sample =>
-    Number.isFinite(sample.user_count)
-  ).sort((a, b) =>
-    new Date(a.checked_at) - new Date(b.checked_at)
-  );
-
-  if (!samples.length) {
-    element.innerHTML = `
-      <p class="message">視聴者数の記録はまだありません。</p>
-    `;
+  if (!sessions.length) {
+    element.innerHTML =
+      `<p class="message">配信記録はまだありません。</p>`;
     return;
   }
 
+  // 最新の配信を初期選択
+  const sortedSessions = [...sessions].sort((a, b) =>
+    new Date(b.started_at) - new Date(a.started_at)
+  );
+
+  if (!sortedSessions.some(session =>
+    session.started_at === selectedViewerSession
+  )) {
+    selectedViewerSession = sortedSessions[0].started_at;
+  }
+
+  const session = sortedSessions.find(item =>
+    item.started_at === selectedViewerSession
+  );
+
+  const samples = (session.viewer_samples || [])
+    .map(sample => ({
+      checked_at: sample.checked_at,
+      user_count: Number(sample.user_count)
+    }))
+    .filter(sample =>
+      Number.isFinite(sample.user_count)
+    )
+    .sort((a, b) =>
+      new Date(a.checked_at) - new Date(b.checked_at)
+    );
+
+  if (!samples.length) {
+    element.innerHTML =
+      `<p class="message">この配信の視聴者数データはありません。</p>`;
+    return;
+  }
+
+  const width = 320;
+  const height = 160;
+  const left = 35;
+  const right = 310;
+  const top = 15;
+  const bottom = 120;
+
   const max = Math.max(1, ...samples.map(s => s.user_count));
 
-  element.innerHTML = samples.map((sample, index) => {
-    const width = Math.max(2, sample.user_count / max * 100);
-    const time = new Date(sample.checked_at).toLocaleString("ja-JP", {
-      month: "numeric",
-      day: "numeric",
-      hour: "2-digit",
-      minute: "2-digit"
-    });
+  const points = samples.map((sample, index) => {
+    const x = samples.length === 1
+      ? (left + right) / 2
+      : left + index / (samples.length - 1) * (right - left);
 
-    return `<div class="bar-row">
-      <span class="bar-label">${escapeHtml(time)}</span>
-      <div class="bar-track">
-        <div class="bar-fill" style="width:${width}%"></div>
-      </div>
-      <span class="bar-value">${sample.user_count}人</span>
-    </div>`;
-  }).join("");
+    const y = bottom - sample.user_count / max * (bottom - top);
+
+    return { x, y, sample };
+  });
+
+  const line = points.map((point, index) =>
+    `${index === 0 ? "M" : "L"} ${point.x} ${point.y}`
+  ).join(" ");
+
+  const circles = points.map(point =>
+    `<circle cx="${point.x}" cy="${point.y}" r="3" fill="#2697e8"/>`
+  ).join("");
+
+  const firstTime = new Date(samples[0].checked_at)
+    .toLocaleTimeString("ja-JP", {hour:"2-digit", minute:"2-digit"});
+
+  const lastTime = new Date(samples[samples.length - 1].checked_at)
+    .toLocaleTimeString("ja-JP", {hour:"2-digit", minute:"2-digit"});
+
+  element.innerHTML = `
+    <svg viewBox="0 0 ${width} ${height}" width="100%">
+      <g stroke="currentColor" opacity="0.15">
+        <path d="M${left} ${top} H${right}
+                 M${left} ${(top + bottom) / 2} H${right}
+                 M${left} ${bottom} H${right}"/>
+      </g>
+      <path d="${line}" fill="none" stroke="#2697e8"
+        stroke-width="2.5" stroke-linecap="round"
+        stroke-linejoin="round"/>
+      ${circles}
+      <g fill="currentColor" font-size="10">
+        <text x="2" y="${top + 3}">${max}人</text>
+        <text x="2" y="${bottom}">0人</text>
+        <text x="${left}" y="145">${firstTime}</text>
+        <text x="${right}" y="145" text-anchor="end">${lastTime}</text>
+      </g>
+    </svg>
+  `;
 }
+
 function renderViewerSessionList(sessions) {
   const list = document.getElementById("viewer-session-list");
   const moreButton = document.getElementById("viewer-session-more");
