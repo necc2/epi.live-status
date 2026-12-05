@@ -306,7 +306,17 @@ function renderViewerChart(sessions) {
 
   const lastTime = new Date(samples[samples.length - 1].checked_at)
     .toLocaleTimeString("ja-JP", {hour:"2-digit", minute:"2-digit"});
+　
+  const maxSample = samples.find(sample =>
+    sample.user_count === max
+  );
 
+  const maxTime = new Date(maxSample.checked_at)
+    .toLocaleTimeString("ja-JP", {
+      hour: "2-digit",
+      minute: "2-digit"
+    });
+  
   element.innerHTML = `
     <svg viewBox="0 0 ${width} ${height}" width="100%">
       <g stroke="currentColor" opacity="0.15">
