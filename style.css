@@ -464,27 +464,36 @@ footer {
     padding: 14px;
   }
 }
+
 .viewer-session-item {
   display: flex;
   flex-direction: column;
   align-items: flex-start;
   gap: 5px;
   width: 100%;
-  padding: 12px;
-  margin-bottom: 8px;
-  border: 1px solid var(--border-color);
-  border-radius: 10px;
-  background: var(--card-bg);
+  padding: 16px 12px;
+  margin: 0;
+  border: none;
+  border-bottom: 1px solid var(--border-color);
+  border-radius: 0;
+  background: transparent;
   color: inherit;
   text-align: left;
   cursor: pointer;
+  transition: background 0.2s;
 }
 
 .viewer-session-item:hover {
-  border-color: #2697e8;
+  background: rgba(38, 151, 232, 0.08);
+}
+
+.viewer-session-item:last-child {
+  border-bottom: none;
 }
 
 .viewer-session-more {
   width: 100%;
-  margin-top: 8px;
+  margin-top: 12px;
+  padding: 12px;
 }
+
