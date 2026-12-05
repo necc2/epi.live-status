@@ -39,7 +39,7 @@ async def main():
     print(f"@{USERNAME} の視聴者数取得テスト開始")
 
     try:
-        await client.start()
+        await client.start(fetch_room_info=True)
     except Exception as e:
         print("接続エラー:", repr(e))
 
