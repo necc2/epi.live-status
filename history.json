@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-05T15:16:37Z",
+  "updated_at": "2026-12-05T15:21:45Z",
   "creators": {
     "epi.kurusu": {
       "name": "EPI.来栖みお🐾",
@@ -39,6 +39,10 @@
           {
             "checked_at": "2026-12-05T15:15:41Z",
             "user_count": 4
+          },
+          {
+            "checked_at": "2026-12-05T15:20:41Z",
+            "user_count": 3
           }
         ]
       },
@@ -56,6 +60,10 @@
           {
             "checked_at": "2026-12-05T15:15:44Z",
             "user_count": 9
+          },
+          {
+            "checked_at": "2026-12-05T15:20:44Z",
+            "user_count": 8
           }
         ]
       },
@@ -213,6 +221,10 @@
           {
             "checked_at": "2026-12-05T15:15:46Z",
             "user_count": 14
+          },
+          {
+            "checked_at": "2026-12-05T15:20:46Z",
+            "user_count": 13
           }
         ]
       },
@@ -397,7 +409,15 @@
     },
     "amaya.hasunose": {
       "name": "EPI.あまや🐸🥼",
-      "active_session": null,
+      "active_session": {
+        "started_at": "2026-12-05T15:21:25Z",
+        "viewer_samples": [
+          {
+            "checked_at": "2026-12-05T15:21:25Z",
+            "user_count": 2
+          }
+        ]
+      },
       "sessions": []
     },
     "pino3jo": {
@@ -427,6 +447,10 @@
         "viewer_samples": [
           {
             "checked_at": "2026-12-05T15:16:29Z",
+            "user_count": 0
+          },
+          {
+            "checked_at": "2026-12-05T15:21:36Z",
             "user_count": 0
           }
         ]
