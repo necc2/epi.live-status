@@ -181,24 +181,48 @@ def update_history(history, creator, status, checked_at):
 
 
 async def check_one(client, creator):
+    username = creator["username"]
+
     try:
-        result = await asyncio.wait_for(
-            client.is_live(
-                unique_id=creator["username"]
-            ),
+        is_live = await asyncio.wait_for(
+            client.is_live(unique_id=username),
             timeout=TIMEOUT_SECONDS
         )
 
-        return "LIVE" if result else "OFFLINE"
+        if not is_live:
+            return "OFFLINE", None
+
+        viewer_count = None
+
+        try:
+            room = await asyncio.wait_for(
+                client.web.fetch_room_info(unique_id=username),
+                timeout=10
+            )
+
+            if isinstance(room, dict):
+                value = room.get("user_count")
+                if value is not None:
+                    viewer_count = int(value)
+
+        except Exception as exc:
+            log.warning(
+                "@%s の視聴者数取得失敗: %s: %s",
+                username,
+                type(exc).__name__,
+                exc
+            )
+
+        return "LIVE", viewer_count
 
     except Exception as exc:
         log.warning(
             "@%s の確認失敗（UNKNOWN）: %s: %s",
-            creator["username"],
+            username,
             type(exc).__name__,
             exc
         )
-        return "UNKNOWN"
+        return "UNKNOWN", None
 
 
 async def main():
@@ -215,12 +239,13 @@ async def main():
     )
 
     for index, creator in enumerate(entries):
-        status = await check_one(client, creator)
+        status, viewer_count = await check_one(client, creator)
         checked_at = now_utc()
 
         results.append({
             **creator,
             "status": status,
+            "viewer_count": viewer_count,
             "checked_at": checked_at,
             "profile_url": (
                 f"https://www.tiktok.com/"
