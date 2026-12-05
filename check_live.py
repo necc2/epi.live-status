@@ -14,8 +14,8 @@ OUTPUT_DIR = ROOT / "dist"
 OUTPUT_FILE = OUTPUT_DIR / "status.json"
 
 TIMEOUT_SECONDS = 25
+DELAY_BETWEEN_CHECKS = 1.5
 MAX_CREATORS = 50
-MAX_CONCURRENT_CHECKS = 1
 
 logging.basicConfig(
     level=logging.INFO,
@@ -52,7 +52,9 @@ def load_creators():
 
     for item in entries:
         if not isinstance(item, dict):
-            log.warning("不正な登録行をスキップ: %r", item)
+            log.warning(
+                "不正な登録行をスキップ: %r", item
+            )
             continue
 
         username = str(
@@ -66,11 +68,16 @@ def load_creators():
         if not username or not re.fullmatch(
             r"[A-Za-z0-9._]+", username
         ):
-            log.warning("不正なTikTok ID: %r", username)
+            log.warning(
+                "TikTok IDが不正なためスキップ: %r",
+                username
+            )
             continue
 
         if username.lower() in seen:
-            log.warning("重複IDをスキップ: %s", username)
+            log.warning(
+                "重複IDをスキップ: %s", username
+            )
             continue
 
         seen.add(username.lower())
@@ -83,43 +90,43 @@ def load_creators():
     return cleaned
 
 
-async def check_one(semaphore, creator):
-    async with semaphore:
-        client = TikTokLiveClient(
-            unique_id=creator["username"]
+async def check_one(client, creator):
+    try:
+        result = await asyncio.wait_for(
+            client.is_live(
+                unique_id=creator["username"]
+            ),
+            timeout=TIMEOUT_SECONDS
         )
 
-        try:
-            result = await asyncio.wait_for(
-                client.is_live(),
-                timeout=TIMEOUT_SECONDS
-            )
+        return "LIVE" if result else "OFFLINE"
 
-            status = "LIVE" if result else "OFFLINE"
-
-        except Exception as exc:
-            status = "UNKNOWN"
-
-            log.warning(
-                "@%s の確認失敗: %s: %s",
-                creator["username"],
-                type(exc).__name__,
-                exc
-            )
-
-        finally:
-            try:
-                await client.web.close()
-            except Exception:
-                pass
-
-        log.info(
-            "%s @%s",
-            status,
-            creator["username"]
+    except Exception as exc:
+        log.warning(
+            "@%s の確認失敗（UNKNOWN）: %s: %s",
+            creator["username"],
+            type(exc).__name__,
+            exc
         )
+        return "UNKNOWN"
 
-        return {
+
+async def main():
+    entries = load_creators()
+
+    results = []
+
+    client = (
+        TikTokLiveClient(
+            unique_id=entries[0]["username"]
+        )
+        if entries else None
+    )
+
+    for index, creator in enumerate(entries):
+        status = await check_one(client, creator)
+
+        results.append({
             **creator,
             "status": status,
             "checked_at": now_utc(),
@@ -127,22 +134,18 @@ async def check_one(semaphore, creator):
                 f"https://www.tiktok.com/"
                 f"@{creator['username']}"
             )
-        }
+        })
 
+        log.info(
+            "%s @%s",
+            status,
+            creator["username"]
+        )
 
-async def main():
-    entries = load_creators()
-
-    semaphore = asyncio.Semaphore(
-        MAX_CONCURRENT_CHECKS
-    )
-
-    results = await asyncio.gather(
-        *[
-            check_one(semaphore, creator)
-            for creator in entries
-        ]
-    )
+        if index < len(entries) - 1:
+            await asyncio.sleep(
+                DELAY_BETWEEN_CHECKS
+            )
 
     payload = {
         "generated_at": now_utc(),
