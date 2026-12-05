@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-05T12:26:37Z",
+  "updated_at": "2026-12-05T12:31:56Z",
   "creators": {
     "epi.kurusu": {
       "name": "EPI.来栖みお🐾",
@@ -49,6 +49,10 @@
           {
             "checked_at": "2026-12-05T12:25:41Z",
             "user_count": 12
+          },
+          {
+            "checked_at": "2026-12-05T12:30:56Z",
+            "user_count": 16
           }
         ]
       },
@@ -123,7 +127,15 @@
     },
     "apap7128": {
       "name": "EPI.なーたでさん(仮)",
-      "active_session": null,
+      "active_session": {
+        "started_at": "2026-12-05T12:31:23Z",
+        "viewer_samples": [
+          {
+            "checked_at": "2026-12-05T12:31:23Z",
+            "user_count": 1
+          }
+        ]
+      },
       "sessions": []
     },
     "shirosaki_toon2": {
@@ -243,6 +255,10 @@
           {
             "checked_at": "2026-12-05T12:26:35Z",
             "user_count": 19
+          },
+          {
+            "checked_at": "2026-12-05T12:31:53Z",
+            "user_count": 16
           }
         ]
       },
@@ -272,6 +288,10 @@
           {
             "checked_at": "2026-12-05T12:26:37Z",
             "user_count": 12
+          },
+          {
+            "checked_at": "2026-12-05T12:31:56Z",
+            "user_count": 19
           }
         ]
       },
