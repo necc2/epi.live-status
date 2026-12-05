@@ -332,6 +332,7 @@ function renderViewerChart(sessions) {
         <text x="2" y="${top + 3}">${max}人</text>
         <text x="2" y="${bottom}">0人</text>
         <text x="${left}" y="145">${firstTime}</text>
+        <text x="${(left + right) / 2}" y="145" text-anchor="middle">最大 ${maxTime}</text>
         <text x="${right}" y="145" text-anchor="end">${lastTime}</text>
       </g>
     </svg>
