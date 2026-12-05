@@ -1,13 +1,25 @@
 
 const STATUS_URL = "./status.json";
+const HISTORY_URL = "./history.json";
+
 const labels = {
   LIVE: "配信中",
   OFFLINE: "オフライン",
   UNKNOWN: "確認不能"
 };
 
+const periods = {
+  "7": "過去7日間",
+  "30": "過去30日間",
+  "90": "過去90日間",
+  "all": "全期間"
+};
+
 let creators = [];
+let historyData = {};
 let isLoading = false;
+let selectedCreator = null;
+let selectedPeriod = "30";
 
 function escapeHtml(value) {
   return String(value ?? "").replace(/[&<>"']/g, ch => ({
@@ -22,6 +34,33 @@ function escapeHtml(value) {
 function profileUrl(username) {
   const clean = String(username || "").replace(/^@/, "");
   return "https://www.tiktok.com/@" + encodeURIComponent(clean);
+}
+
+function formatDuration(seconds) {
+  seconds = Math.max(0, Math.floor(Number(seconds) || 0));
+
+  const hours = Math.floor(seconds / 3600);
+  const minutes = Math.floor((seconds % 3600) / 60);
+
+  if (hours > 0) return `${hours}時間${minutes}分`;
+  return `${minutes}分`;
+}
+
+function getSessionDuration(session) {
+  if (Number.isFinite(Number(session.duration_seconds))) {
+    return Math.max(0, Number(session.duration_seconds));
+  }
+
+  if (session.started_at && session.ended_at) {
+    const start = new Date(session.started_at).getTime();
+    const end = new Date(session.ended_at).getTime();
+
+    if (Number.isFinite(start) && Number.isFinite(end)) {
+      return Math.max(0, (end - start) / 1000);
+    }
+  }
+
+  return 0;
 }
 
 function render() {
@@ -56,7 +95,7 @@ function render() {
     list.innerHTML = `<p class="message">${
       creators.length
         ? "検索結果がありません。"
-        : "登録クリエイターがいません。creators.json に登録してください。"
+        : "登録クリエイターがいません。"
     }</p>`;
     return;
   }
@@ -72,7 +111,11 @@ function render() {
 
     return `<article class="creator">
       <div class="creator-main">
-        <div class="creator-name">${escapeHtml(c.name || c.username)}</div>
+        <button
+          class="creator-open"
+          type="button"
+          data-username="${escapeHtml(c.username)}"
+        >${escapeHtml(c.name || c.username)}</button>
         <div class="creator-id">
           <a href="${profileUrl(c.username)}"
              target="_blank"
@@ -87,6 +130,215 @@ function render() {
   }).join("");
 }
 
+function showListPage() {
+  selectedCreator = null;
+
+  document.getElementById("list-page").hidden = false;
+  document.getElementById("detail-page").hidden = true;
+  document.getElementById("refresh").hidden = false;
+
+  window.scrollTo({ top: 0, behavior: "smooth" });
+}
+
+function showDetailPage(username) {
+  const creator = creators.find(c => c.username === username);
+
+  if (!creator) return;
+
+  selectedCreator = creator;
+
+  document.getElementById("list-page").hidden = true;
+  document.getElementById("detail-page").hidden = false;
+  document.getElementById("refresh").hidden = true;
+
+  document.getElementById("detail-name").textContent =
+    creator.name || creator.username;
+
+  document.getElementById("detail-username").textContent =
+    "@" + creator.username;
+
+  document.getElementById("detail-tiktok").href =
+    profileUrl(creator.username);
+
+  const status = ["LIVE", "OFFLINE", "UNKNOWN"].includes(creator.status)
+    ? creator.status
+    : "UNKNOWN";
+
+  document.getElementById("detail-status").innerHTML =
+    `<span class="state state-${status}">${labels[status]}</span>`;
+
+  selectedPeriod = "30";
+
+  document.querySelectorAll("[data-period]").forEach(button => {
+    button.classList.toggle(
+      "selected",
+      button.dataset.period === selectedPeriod
+    );
+  });
+
+  renderAnalytics();
+
+  window.scrollTo({ top: 0, behavior: "smooth" });
+}
+
+function getFilteredSessions() {
+  if (!selectedCreator) return [];
+
+  const record = historyData.creators?.[selectedCreator.username];
+
+  if (!record || !Array.isArray(record.sessions)) return [];
+
+  const now = Date.now();
+
+  let sessions = record.sessions.filter(session =>
+    session.started_at &&
+    session.ended_at &&
+    Number.isFinite(new Date(session.started_at).getTime())
+  );
+
+  if (selectedPeriod !== "all") {
+    const days = Number(selectedPeriod);
+    const limit = now - days * 24 * 60 * 60 * 1000;
+
+    sessions = sessions.filter(session =>
+      new Date(session.started_at).getTime() >= limit
+    );
+  }
+
+  return sessions.sort((a, b) =>
+    new Date(b.started_at) - new Date(a.started_at)
+  );
+}
+
+function renderBarChart(elementId, labels, values) {
+  const element = document.getElementById(elementId);
+  const max = Math.max(1, ...values);
+
+  element.innerHTML = labels.map((label, index) => {
+    const value = values[index] || 0;
+    const width = value === 0 ? 0 : Math.max(2, value / max * 100);
+
+    return `<div class="bar-row">
+      <span class="bar-label">${escapeHtml(label)}</span>
+      <div class="bar-track">
+        <div class="bar-fill" style="width:${width}%"></div>
+      </div>
+      <span class="bar-value">${value}</span>
+    </div>`;
+  }).join("");
+}
+
+function renderAnalytics() {
+  if (!selectedCreator) return;
+
+  const sessions = getFilteredSessions();
+
+  document.getElementById("analytics-period-label").textContent =
+    periods[selectedPeriod];
+
+  const count = sessions.length;
+
+  const totalSeconds = sessions.reduce(
+    (sum, session) => sum + getSessionDuration(session), 0
+  );
+
+  const averageSeconds = count ? totalSeconds / count : 0;
+
+  const longestSeconds = count
+    ? Math.max(...sessions.map(getSessionDuration))
+    : 0;
+
+  document.getElementById("stat-count").textContent =
+    `${count}回`;
+
+  document.getElementById("stat-total").textContent =
+    formatDuration(totalSeconds);
+
+  document.getElementById("stat-average").textContent =
+    formatDuration(averageSeconds);
+
+  document.getElementById("stat-longest").textContent =
+    formatDuration(longestSeconds);
+
+  // 曜日別集計（月曜日始まり）
+  const weekdays = ["月", "火", "水", "木", "金", "土", "日"];
+  const weekdayCounts = Array(7).fill(0);
+
+  sessions.forEach(session => {
+    const day = new Date(session.started_at).getDay();
+    const index = (day + 6) % 7;
+    weekdayCounts[index]++;
+  });
+
+  renderBarChart("weekday-chart", weekdays, weekdayCounts);
+
+  // 4時間ごとの時間帯集計
+  const hourLabels = [
+    "0〜3時",
+    "4〜7時",
+    "8〜11時",
+    "12〜15時",
+    "16〜19時",
+    "20〜23時"
+  ];
+
+  const hourCounts = Array(6).fill(0);
+
+  sessions.forEach(session => {
+    const hour = new Date(session.started_at).getHours();
+    hourCounts[Math.floor(hour / 4)]++;
+  });
+
+  renderBarChart("hour-chart", hourLabels, hourCounts);
+
+  // 配信履歴
+  const sessionList = document.getElementById("session-list");
+
+  if (!sessions.length) {
+    sessionList.innerHTML = `
+      <p class="message">
+        この期間の配信記録はまだありません。<br>
+        データ蓄積後にここへ表示されます。
+      </p>
+    `;
+  } else {
+    sessionList.innerHTML = sessions.map(session => {
+      const start = new Date(session.started_at);
+      const end = new Date(session.ended_at);
+
+      return `<div class="session-item">
+        <div>
+          <div class="session-date">
+            ${escapeHtml(start.toLocaleDateString("ja-JP"))}
+          </div>
+          <div class="checked">
+            ${escapeHtml(start.toLocaleTimeString("ja-JP", {
+              hour: "2-digit",
+              minute: "2-digit"
+            }))} 〜 ${escapeHtml(end.toLocaleTimeString("ja-JP", {
+              hour: "2-digit",
+              minute: "2-digit"
+            }))}
+          </div>
+        </div>
+        <div class="session-duration">
+          ${formatDuration(getSessionDuration(session))}
+        </div>
+      </div>`;
+    }).join("");
+  }
+
+  const record = historyData.creators?.[selectedCreator.username];
+
+  const updated = historyData.updated_at
+    ? new Date(historyData.updated_at).toLocaleString("ja-JP")
+    : "未記録";
+
+  document.getElementById("history-updated").textContent =
+    `履歴更新：${updated}` +
+    (record?.active_session ? " ・ 現在の配信を記録中" : "");
+}
+
 async function loadData(showMessage = true) {
   if (isLoading) return;
 
@@ -99,22 +351,28 @@ async function loadData(showMessage = true) {
   button.textContent = "更新中…";
 
   try {
-    const response = await fetch(
-      `${STATUS_URL}?t=${Date.now()}`,
-      { cache: "no-store" }
-    );
+    const [statusResponse, historyResponse] = await Promise.all([
+      fetch(`${STATUS_URL}?t=${Date.now()}`, { cache: "no-store" }),
+      fetch(`${HISTORY_URL}?t=${Date.now()}`, { cache: "no-store" })
+    ]);
 
-    if (!response.ok) {
-      throw new Error(`HTTP ${response.status}`);
+    if (!statusResponse.ok) {
+      throw new Error(`status.json HTTP ${statusResponse.status}`);
     }
 
-    const data = await response.json();
+    if (!historyResponse.ok) {
+      throw new Error(`history.json HTTP ${historyResponse.status}`);
+    }
+
+    const data = await statusResponse.json();
+    const history = await historyResponse.json();
 
     if (!Array.isArray(data.creators)) {
       throw new Error("データ形式が正しくありません");
     }
 
     creators = data.creators;
+    historyData = history;
 
     const generatedAt = data.generated_at
       ? new Date(data.generated_at).toLocaleString("ja-JP")
@@ -125,6 +383,19 @@ async function loadData(showMessage = true) {
 
     render();
 
+    if (selectedCreator) {
+      const latestCreator = creators.find(
+        c => c.username === selectedCreator.username
+      );
+
+      if (latestCreator) {
+        selectedCreator = latestCreator;
+        showDetailPage(latestCreator.username);
+      } else {
+        showListPage();
+      }
+    }
+
   } catch (error) {
     document.getElementById("updated").textContent =
       "更新に失敗しました。時間をおいて再度お試しください。";
@@ -133,7 +404,7 @@ async function loadData(showMessage = true) {
       document.getElementById("creator-list").innerHTML =
         `<p class="message">
           データ取得エラー：${escapeHtml(error.message)}<br>
-          Pagesの公開状態とstatus.jsonを確認してください。
+          status.jsonとhistory.jsonを確認してください。
         </p>`;
     }
 
@@ -144,16 +415,43 @@ async function loadData(showMessage = true) {
   }
 }
 
+// クリエイター名をタップ
+document.getElementById("creator-list").addEventListener("click", event => {
+  const button = event.target.closest("[data-username]");
+
+  if (button) {
+    showDetailPage(button.dataset.username);
+  }
+});
+
+// 一覧へ戻る
+document.getElementById("back-button").addEventListener("click", showListPage);
+
+// 分析期間の切り替え
+document.querySelectorAll("[data-period]").forEach(button => {
+  button.addEventListener("click", () => {
+    selectedPeriod = button.dataset.period;
+
+    document.querySelectorAll("[data-period]").forEach(item => {
+      item.classList.toggle("selected", item === button);
+    });
+
+    renderAnalytics();
+  });
+});
+
+// 手動更新
 document.getElementById("refresh").addEventListener("click", () => {
   loadData();
 });
 
+// 検索
 document.getElementById("search").addEventListener("input", render);
 
-// ページを開いたときに読み込み
+// 最初の読み込み
 loadData();
 
-// 60秒ごとに公開データを自動で読み直す
+// 60秒ごとに公開データを再取得
 setInterval(() => {
   loadData(false);
 }, 60 * 1000);
