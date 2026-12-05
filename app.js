@@ -109,13 +109,16 @@ function render() {
       ? new Date(c.checked_at).toLocaleString("ja-JP")
       : "未確認";
 
-    return `<article class="creator">
+    return `<article
+      class="creator"
+      data-username="${escapeHtml(c.username)}"
+      role="button"
+      tabindex="0"
+    >
       <div class="creator-main">
-        <button
-          class="creator-open"
-          type="button"
-          data-username="${escapeHtml(c.username)}"
-        >${escapeHtml(c.name || c.username)}</button>
+        <div class="creator-name">
+          ${escapeHtml(c.name || c.username)}
+        </div>
         <div class="creator-id">
           <a href="${profileUrl(c.username)}"
              target="_blank"
@@ -126,7 +129,7 @@ function render() {
         <span class="state state-${status}">${labels[status]}</span>
         <div class="checked">最終確認：${escapeHtml(checked)}</div>
       </div>
-    </article>`;
+    </article>`;     
   }).join("");
 }
 
