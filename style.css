@@ -465,13 +465,14 @@ footer {
   }
 }
 
+
 .viewer-session-item {
   display: flex;
   flex-direction: column;
   align-items: flex-start;
-  gap: 5px;
+  gap: 6px;
   width: 100%;
-  padding: 16px 12px;
+  padding: 14px 12px;
   margin: 0;
   border: none;
   border-bottom: 1px solid var(--border-color);
@@ -485,6 +486,20 @@ footer {
 
 .viewer-session-item:hover {
   background: rgba(38, 151, 232, 0.08);
+}
+
+.viewer-session-item.selected {
+  background: rgba(38, 151, 232, 0.12);
+}
+
+.viewer-session-item strong {
+  font-size: 16px;
+  font-weight: 700;
+}
+
+.viewer-session-item span {
+  font-size: 13px;
+  color: var(--text-muted);
 }
 
 .viewer-session-item:last-child {
