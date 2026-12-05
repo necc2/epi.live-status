@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-05T15:46:46Z",
+  "updated_at": "2026-12-05T15:51:44Z",
   "creators": {
     "epi.kurusu": {
       "name": "EPI.来栖みお🐾",
@@ -63,6 +63,10 @@
           {
             "checked_at": "2026-12-05T15:45:43Z",
             "user_count": 8
+          },
+          {
+            "checked_at": "2026-12-05T15:50:42Z",
+            "user_count": 8
           }
         ]
       },
@@ -104,6 +108,10 @@
           {
             "checked_at": "2026-12-05T15:45:46Z",
             "user_count": 10
+          },
+          {
+            "checked_at": "2026-12-05T15:50:44Z",
+            "user_count": 8
           }
         ]
       },
@@ -285,6 +293,10 @@
           {
             "checked_at": "2026-12-05T15:45:48Z",
             "user_count": 13
+          },
+          {
+            "checked_at": "2026-12-05T15:50:47Z",
+            "user_count": 15
           }
         ]
       },
@@ -308,7 +320,15 @@
     },
     "natsukiotowa": {
       "name": "EPI.菜月さん(仮)",
-      "active_session": null,
+      "active_session": {
+        "started_at": "2026-12-05T15:50:54Z",
+        "viewer_samples": [
+          {
+            "checked_at": "2026-12-05T15:50:54Z",
+            "user_count": 0
+          }
+        ]
+      },
       "sessions": []
     },
     "mua_bear_0710": {
@@ -491,6 +511,10 @@
           {
             "checked_at": "2026-12-05T15:46:26Z",
             "user_count": 3
+          },
+          {
+            "checked_at": "2026-12-05T15:51:25Z",
+            "user_count": 3
           }
         ]
       },
@@ -544,6 +568,10 @@
           {
             "checked_at": "2026-12-05T15:46:37Z",
             "user_count": 2
+          },
+          {
+            "checked_at": "2026-12-05T15:51:36Z",
+            "user_count": 4
           }
         ]
       },
