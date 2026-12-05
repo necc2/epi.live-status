@@ -390,18 +390,18 @@ function renderViewerSessionList(sessions) {
     const max = counts.length ? Math.max(...counts) : null;
 
     return `
-      <button
-        class="viewer-session-item ${session.started_at === selectedViewerSession ? "selected" : ""}"
-        data-session-index="${index}"
-        type="button"
-      >
-        <strong>${escapeHtml(dateLabel)}</strong>
-        <span>${escapeHtml(startTime)}〜${escapeHtml(endTime)}</span>
-        <span>
-          最大視聴者数：${max === null ? "データなし" : `${max}人`}
-        </span>
-      </button>
-    `;
+  <button
+    class="viewer-session-item ${session.started_at === selectedViewerSession ? "selected" : ""}"
+    data-session-index="${index}"
+    type="button"
+  >
+    <strong>${escapeHtml(dateLabel)}</strong>
+    <div class="viewer-session-info">
+      <span>${escapeHtml(startTime)}〜${escapeHtml(endTime)}</span>
+      <span>最大視聴者数：${max === null ? "データなし" : `${max}人`}</span>
+    </div>
+  </button>
+`;
   }).join("");
 
   moreButton.hidden = sortedSessions.length <= 3;
