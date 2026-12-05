@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-05T11:36:38Z",
+  "updated_at": "2026-12-05T11:41:44Z",
   "creators": {
     "epi.kurusu": {
       "name": "EPI.来栖みお🐾",
@@ -10,7 +10,12 @@
       "name": "EPI.Dahlia🪐🩰",
       "active_session": {
         "started_at": "2026-12-05T11:35:39Z",
-        "viewer_samples": []
+        "viewer_samples": [
+          {
+            "checked_at": "2026-12-05T11:40:41Z",
+            "user_count": 5
+          }
+        ]
       },
       "sessions": []
     },
