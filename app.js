@@ -338,6 +338,7 @@ function renderAnalytics() {
     weekdayCounts[index]++;
   });
 
+  renderViewerChart(sessions);
   renderBarChart("weekday-chart", weekdays, weekdayCounts);
 
   // 4時間ごとの時間帯集計
