@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-05T16:26:37Z",
+  "updated_at": "2026-12-05T16:31:52Z",
   "creators": {
     "epi.kurusu": {
       "name": "EPI.来栖みお🐾",
@@ -95,6 +95,10 @@
           {
             "checked_at": "2026-12-05T16:25:36Z",
             "user_count": 6
+          },
+          {
+            "checked_at": "2026-12-05T16:30:50Z",
+            "user_count": 4
           }
         ]
       },
@@ -168,6 +172,10 @@
           {
             "checked_at": "2026-12-05T16:25:38Z",
             "user_count": 5
+          },
+          {
+            "checked_at": "2026-12-05T16:30:52Z",
+            "user_count": 7
           }
         ]
       },
@@ -426,6 +434,10 @@
           {
             "checked_at": "2026-12-05T16:25:47Z",
             "user_count": 7
+          },
+          {
+            "checked_at": "2026-12-05T16:31:01Z",
+            "user_count": 7
           }
         ]
       },
@@ -516,6 +528,10 @@
           {
             "checked_at": "2026-12-05T16:26:00Z",
             "user_count": 5
+          },
+          {
+            "checked_at": "2026-12-05T16:31:14Z",
+            "user_count": 4
           }
         ]
       },
@@ -671,6 +687,10 @@
           {
             "checked_at": "2026-12-05T16:26:18Z",
             "user_count": 2
+          },
+          {
+            "checked_at": "2026-12-05T16:31:33Z",
+            "user_count": 2
           }
         ]
       },
@@ -698,64 +718,68 @@
     },
     "mahiro.n.0408": {
       "name": "EPI.堕天使こあさん(仮)",
-      "active_session": {
-        "started_at": "2026-12-05T15:16:29Z",
-        "viewer_samples": [
-          {
-            "checked_at": "2026-12-05T15:16:29Z",
-            "user_count": 0
-          },
-          {
-            "checked_at": "2026-12-05T15:21:36Z",
-            "user_count": 0
-          },
-          {
-            "checked_at": "2026-12-05T15:26:30Z",
-            "user_count": 2
-          },
-          {
-            "checked_at": "2026-12-05T15:31:45Z",
-            "user_count": 1
-          },
-          {
-            "checked_at": "2026-12-05T15:36:37Z",
-            "user_count": 3
-          },
-          {
-            "checked_at": "2026-12-05T15:46:37Z",
-            "user_count": 2
-          },
-          {
-            "checked_at": "2026-12-05T15:51:36Z",
-            "user_count": 4
-          },
-          {
-            "checked_at": "2026-12-05T15:56:36Z",
-            "user_count": 3
-          },
-          {
-            "checked_at": "2026-12-05T16:01:58Z",
-            "user_count": 2
-          },
-          {
-            "checked_at": "2026-12-05T16:11:38Z",
-            "user_count": 5
-          },
-          {
-            "checked_at": "2026-12-05T16:16:37Z",
-            "user_count": 5
-          },
-          {
-            "checked_at": "2026-12-05T16:21:38Z",
-            "user_count": 5
-          },
-          {
-            "checked_at": "2026-12-05T16:26:29Z",
-            "user_count": 4
-          }
-        ]
-      },
-      "sessions": []
+      "active_session": null,
+      "sessions": [
+        {
+          "started_at": "2026-12-05T15:16:29Z",
+          "ended_at": "2026-12-05T16:31:44Z",
+          "duration_seconds": 4515,
+          "viewer_samples": [
+            {
+              "checked_at": "2026-12-05T15:16:29Z",
+              "user_count": 0
+            },
+            {
+              "checked_at": "2026-12-05T15:21:36Z",
+              "user_count": 0
+            },
+            {
+              "checked_at": "2026-12-05T15:26:30Z",
+              "user_count": 2
+            },
+            {
+              "checked_at": "2026-12-05T15:31:45Z",
+              "user_count": 1
+            },
+            {
+              "checked_at": "2026-12-05T15:36:37Z",
+              "user_count": 3
+            },
+            {
+              "checked_at": "2026-12-05T15:46:37Z",
+              "user_count": 2
+            },
+            {
+              "checked_at": "2026-12-05T15:51:36Z",
+              "user_count": 4
+            },
+            {
+              "checked_at": "2026-12-05T15:56:36Z",
+              "user_count": 3
+            },
+            {
+              "checked_at": "2026-12-05T16:01:58Z",
+              "user_count": 2
+            },
+            {
+              "checked_at": "2026-12-05T16:11:38Z",
+              "user_count": 5
+            },
+            {
+              "checked_at": "2026-12-05T16:16:37Z",
+              "user_count": 5
+            },
+            {
+              "checked_at": "2026-12-05T16:21:38Z",
+              "user_count": 5
+            },
+            {
+              "checked_at": "2026-12-05T16:26:29Z",
+              "user_count": 4
+            }
+          ]
+        }
+      ]
     },
     "rion_728": {
       "name": "EPI.莉音",
