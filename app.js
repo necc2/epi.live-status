@@ -418,12 +418,27 @@ async function loadData(showMessage = true) {
   }
 }
 
-// クリエイター名をタップ
+// クリエイター枠をタップ
 document.getElementById("creator-list").addEventListener("click", event => {
-  const button = event.target.closest("[data-username]");
+  // TikTok IDのリンクを押した場合は詳細ページへ移動しない
+  if (event.target.closest(".creator-id a")) return;
 
-  if (button) {
-    showDetailPage(button.dataset.username);
+  const card = event.target.closest(".creator[data-username]");
+
+  if (card) {
+    showDetailPage(card.dataset.username);
+  }
+});
+
+// キーボード操作にも対応
+document.getElementById("creator-list").addEventListener("keydown", event => {
+  if (event.key !== "Enter" && event.key !== " ") return;
+
+  const card = event.target.closest(".creator[data-username]");
+
+  if (card) {
+    event.preventDefault();
+    showDetailPage(card.dataset.username);
   }
 });
 
