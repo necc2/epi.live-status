@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-06T18:01:59Z",
+  "updated_at": "2026-12-06T18:06:34Z",
   "creators": {
     "epi.kurusu": {
       "name": "EPI.来栖みお🐾",
@@ -1242,7 +1242,15 @@
     },
     "mua_bear_0710": {
       "name": "EPI.むあさん(仮)",
-      "active_session": null,
+      "active_session": {
+        "started_at": "2026-12-06T18:05:49Z",
+        "viewer_samples": [
+          {
+            "checked_at": "2026-12-06T18:05:49Z",
+            "user_count": 2
+          }
+        ]
+      },
       "sessions": [
         {
           "started_at": "2026-12-05T12:45:53Z",
