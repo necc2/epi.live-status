@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-06T13:36:45Z",
+  "updated_at": "2026-12-06T13:41:48Z",
   "creators": {
     "epi.kurusu": {
       "name": "EPI.来栖みお🐾",
@@ -1011,6 +1011,10 @@
           {
             "checked_at": "2026-12-06T13:35:50Z",
             "user_count": 2
+          },
+          {
+            "checked_at": "2026-12-06T13:40:58Z",
+            "user_count": 2
           }
         ]
       },
@@ -1471,64 +1475,68 @@
     },
     "shirosaki_toon2": {
       "name": "EPI.とおんせん(仮)",
-      "active_session": {
-        "started_at": "2026-12-06T12:36:07Z",
-        "viewer_samples": [
-          {
-            "checked_at": "2026-12-06T12:36:07Z",
-            "user_count": 2
-          },
-          {
-            "checked_at": "2026-12-06T12:41:12Z",
-            "user_count": 2
-          },
-          {
-            "checked_at": "2026-12-06T12:46:13Z",
-            "user_count": 4
-          },
-          {
-            "checked_at": "2026-12-06T12:51:29Z",
-            "user_count": 3
-          },
-          {
-            "checked_at": "2026-12-06T12:56:06Z",
-            "user_count": 3
-          },
-          {
-            "checked_at": "2026-12-06T13:01:30Z",
-            "user_count": 3
-          },
-          {
-            "checked_at": "2026-12-06T13:06:12Z",
-            "user_count": 4
-          },
-          {
-            "checked_at": "2026-12-06T13:11:16Z",
-            "user_count": 2
-          },
-          {
-            "checked_at": "2026-12-06T13:16:14Z",
-            "user_count": 3
-          },
-          {
-            "checked_at": "2026-12-06T13:21:13Z",
-            "user_count": 9
-          },
-          {
-            "checked_at": "2026-12-06T13:26:10Z",
-            "user_count": 7
-          },
-          {
-            "checked_at": "2026-12-06T13:31:28Z",
-            "user_count": 3
-          },
-          {
-            "checked_at": "2026-12-06T13:36:11Z",
-            "user_count": 3
-          }
-        ]
-      },
-      "sessions": []
+      "active_session": null,
+      "sessions": [
+        {
+          "started_at": "2026-12-06T12:36:07Z",
+          "ended_at": "2026-12-06T13:41:18Z",
+          "duration_seconds": 3911,
+          "viewer_samples": [
+            {
+              "checked_at": "2026-12-06T12:36:07Z",
+              "user_count": 2
+            },
+            {
+              "checked_at": "2026-12-06T12:41:12Z",
+              "user_count": 2
+            },
+            {
+              "checked_at": "2026-12-06T12:46:13Z",
+              "user_count": 4
+            },
+            {
+              "checked_at": "2026-12-06T12:51:29Z",
+              "user_count": 3
+            },
+            {
+              "checked_at": "2026-12-06T12:56:06Z",
+              "user_count": 3
+            },
+            {
+              "checked_at": "2026-12-06T13:01:30Z",
+              "user_count": 3
+            },
+            {
+              "checked_at": "2026-12-06T13:06:12Z",
+              "user_count": 4
+            },
+            {
+              "checked_at": "2026-12-06T13:11:16Z",
+              "user_count": 2
+            },
+            {
+              "checked_at": "2026-12-06T13:16:14Z",
+              "user_count": 3
+            },
+            {
+              "checked_at": "2026-12-06T13:21:13Z",
+              "user_count": 9
+            },
+            {
+              "checked_at": "2026-12-06T13:26:10Z",
+              "user_count": 7
+            },
+            {
+              "checked_at": "2026-12-06T13:31:28Z",
+              "user_count": 3
+            },
+            {
+              "checked_at": "2026-12-06T13:36:11Z",
+              "user_count": 3
+            }
+          ]
+        }
+      ]
     },
     "akamoringo": {
       "name": "EPI.あかもりさん(仮)",
@@ -2440,6 +2448,10 @@
           {
             "checked_at": "2026-12-06T13:36:42Z",
             "user_count": 28
+          },
+          {
+            "checked_at": "2026-12-06T13:41:46Z",
+            "user_count": 31
           }
         ]
       },
