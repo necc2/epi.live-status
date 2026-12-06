@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-06T14:31:56Z",
+  "updated_at": "2026-12-06T14:36:41Z",
   "creators": {
     "epi.kurusu": {
       "name": "EPI.来栖みお🐾",
@@ -750,7 +750,15 @@
     },
     "epi..momo": {
       "name": "EPI.Momo🦋🎮💎",
-      "active_session": null,
+      "active_session": {
+        "started_at": "2026-12-06T14:35:46Z",
+        "viewer_samples": [
+          {
+            "checked_at": "2026-12-06T14:35:46Z",
+            "user_count": 2
+          }
+        ]
+      },
       "sessions": [
         {
           "started_at": "2026-12-05T08:55:45Z",
@@ -918,6 +926,10 @@
           {
             "checked_at": "2026-12-06T14:31:05Z",
             "user_count": 4
+          },
+          {
+            "checked_at": "2026-12-06T14:35:48Z",
+            "user_count": 5
           }
         ]
       },
@@ -1094,6 +1106,10 @@
           },
           {
             "checked_at": "2026-12-06T14:31:07Z",
+            "user_count": 3
+          },
+          {
+            "checked_at": "2026-12-06T14:35:51Z",
             "user_count": 3
           }
         ]
@@ -1756,6 +1772,10 @@
           {
             "checked_at": "2026-12-06T14:31:34Z",
             "user_count": 4
+          },
+          {
+            "checked_at": "2026-12-06T14:36:17Z",
+            "user_count": 4
           }
         ]
       },
@@ -2167,6 +2187,10 @@
           {
             "checked_at": "2026-12-06T14:31:44Z",
             "user_count": 5
+          },
+          {
+            "checked_at": "2026-12-06T14:36:25Z",
+            "user_count": 3
           }
         ]
       },
@@ -2608,6 +2632,10 @@
           {
             "checked_at": "2026-12-06T14:26:41Z",
             "user_count": 26
+          },
+          {
+            "checked_at": "2026-12-06T14:36:39Z",
+            "user_count": 25
           }
         ]
       },
