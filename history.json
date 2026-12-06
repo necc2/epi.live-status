@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-06T15:16:44Z",
+  "updated_at": "2026-12-06T15:21:41Z",
   "creators": {
     "epi.kurusu": {
       "name": "EPI.来栖みお🐾",
@@ -198,6 +198,10 @@
           },
           {
             "checked_at": "2026-12-06T15:15:42Z",
+            "user_count": 6
+          },
+          {
+            "checked_at": "2026-12-06T15:20:40Z",
             "user_count": 6
           }
         ]
@@ -804,6 +808,10 @@
           {
             "checked_at": "2026-12-06T15:15:48Z",
             "user_count": 8
+          },
+          {
+            "checked_at": "2026-12-06T15:20:47Z",
+            "user_count": 7
           }
         ]
       },
@@ -1613,23 +1621,7 @@
     },
     "apap7128": {
       "name": "EPI.なーたでさん(仮)",
-      "active_session": {
-        "started_at": "2026-12-06T15:06:17Z",
-        "viewer_samples": [
-          {
-            "checked_at": "2026-12-06T15:06:17Z",
-            "user_count": 3
-          },
-          {
-            "checked_at": "2026-12-06T15:11:15Z",
-            "user_count": 3
-          },
-          {
-            "checked_at": "2026-12-06T15:16:11Z",
-            "user_count": 5
-          }
-        ]
-      },
+      "active_session": null,
       "sessions": [
         {
           "started_at": "2026-12-05T12:31:23Z",
@@ -1666,6 +1658,25 @@
             {
               "checked_at": "2026-12-05T18:29:28Z",
               "user_count": 1
+            }
+          ]
+        },
+        {
+          "started_at": "2026-12-06T15:06:17Z",
+          "ended_at": "2026-12-06T15:21:08Z",
+          "duration_seconds": 891,
+          "viewer_samples": [
+            {
+              "checked_at": "2026-12-06T15:06:17Z",
+              "user_count": 3
+            },
+            {
+              "checked_at": "2026-12-06T15:11:15Z",
+              "user_count": 3
+            },
+            {
+              "checked_at": "2026-12-06T15:16:11Z",
+              "user_count": 5
             }
           ]
         }
@@ -1757,6 +1768,10 @@
           {
             "checked_at": "2026-12-06T15:16:17Z",
             "user_count": 3
+          },
+          {
+            "checked_at": "2026-12-06T15:21:15Z",
+            "user_count": 6
           }
         ]
       },
@@ -1925,6 +1940,10 @@
           },
           {
             "checked_at": "2026-12-06T15:16:20Z",
+            "user_count": 5
+          },
+          {
+            "checked_at": "2026-12-06T15:21:17Z",
             "user_count": 5
           }
         ]
@@ -2373,6 +2392,10 @@
           {
             "checked_at": "2026-12-06T15:16:29Z",
             "user_count": 5
+          },
+          {
+            "checked_at": "2026-12-06T15:21:26Z",
+            "user_count": 4
           }
         ]
       },
