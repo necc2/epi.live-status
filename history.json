@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-06T15:02:07Z",
+  "updated_at": "2026-12-06T15:06:51Z",
   "creators": {
     "epi.kurusu": {
       "name": "EPI.来栖みお🐾",
@@ -185,7 +185,15 @@
     },
     "epi.mona": {
       "name": "EPI.もなさん(仮)",
-      "active_session": null,
+      "active_session": {
+        "started_at": "2026-12-06T15:05:48Z",
+        "viewer_samples": [
+          {
+            "checked_at": "2026-12-06T15:05:48Z",
+            "user_count": 5
+          }
+        ]
+      },
       "sessions": [
         {
           "started_at": "2026-12-05T15:10:55Z",
@@ -776,6 +784,10 @@
           {
             "checked_at": "2026-12-06T15:01:12Z",
             "user_count": 7
+          },
+          {
+            "checked_at": "2026-12-06T15:05:55Z",
+            "user_count": 7
           }
         ]
       },
@@ -970,6 +982,10 @@
           {
             "checked_at": "2026-12-06T15:01:15Z",
             "user_count": 5
+          },
+          {
+            "checked_at": "2026-12-06T15:05:57Z",
+            "user_count": 4
           }
         ]
       },
@@ -1578,7 +1594,15 @@
     },
     "apap7128": {
       "name": "EPI.なーたでさん(仮)",
-      "active_session": null,
+      "active_session": {
+        "started_at": "2026-12-06T15:06:17Z",
+        "viewer_samples": [
+          {
+            "checked_at": "2026-12-06T15:06:17Z",
+            "user_count": 3
+          }
+        ]
+      },
       "sessions": [
         {
           "started_at": "2026-12-05T12:31:23Z",
@@ -1692,7 +1716,15 @@
     },
     "tokichan80": {
       "name": "EPI.月音🌙(仮)",
-      "active_session": null,
+      "active_session": {
+        "started_at": "2026-12-06T15:06:25Z",
+        "viewer_samples": [
+          {
+            "checked_at": "2026-12-06T15:06:25Z",
+            "user_count": 3
+          }
+        ]
+      },
       "sessions": [
         {
           "started_at": "2026-12-06T05:16:18Z",
@@ -1847,6 +1879,10 @@
           {
             "checked_at": "2026-12-06T15:01:43Z",
             "user_count": 5
+          },
+          {
+            "checked_at": "2026-12-06T15:06:28Z",
+            "user_count": 7
           }
         ]
       },
@@ -2282,6 +2318,10 @@
           {
             "checked_at": "2026-12-06T15:01:52Z",
             "user_count": 5
+          },
+          {
+            "checked_at": "2026-12-06T15:06:37Z",
+            "user_count": 8
           }
         ]
       },
