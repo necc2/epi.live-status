@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-06T05:11:41Z",
+  "updated_at": "2026-12-06T05:16:43Z",
   "creators": {
     "epi.kurusu": {
       "name": "EPI.来栖みお🐾",
@@ -754,7 +754,15 @@
     },
     "chu_c4t": {
       "name": "🩷EPI.ちゆ🩵",
-      "active_session": null,
+      "active_session": {
+        "started_at": "2026-12-06T05:16:06Z",
+        "viewer_samples": [
+          {
+            "checked_at": "2026-12-06T05:16:06Z",
+            "user_count": 0
+          }
+        ]
+      },
       "sessions": [
         {
           "started_at": "2026-12-05T16:01:27Z",
@@ -865,7 +873,15 @@
     },
     "tokichan80": {
       "name": "EPI.月音🌙(仮)",
-      "active_session": null,
+      "active_session": {
+        "started_at": "2026-12-06T05:16:18Z",
+        "viewer_samples": [
+          {
+            "checked_at": "2026-12-06T05:16:18Z",
+            "user_count": 0
+          }
+        ]
+      },
       "sessions": []
     },
     "epi35016": {
@@ -892,6 +908,10 @@
           },
           {
             "checked_at": "2026-12-06T05:11:20Z",
+            "user_count": 3
+          },
+          {
+            "checked_at": "2026-12-06T05:16:23Z",
             "user_count": 3
           }
         ]
