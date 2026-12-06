@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-06T11:46:38Z",
+  "updated_at": "2026-12-06T11:51:41Z",
   "creators": {
     "epi.kurusu": {
       "name": "EPI.来栖みお🐾",
@@ -455,6 +455,10 @@
           {
             "checked_at": "2026-12-06T11:45:47Z",
             "user_count": 19
+          },
+          {
+            "checked_at": "2026-12-06T11:50:45Z",
+            "user_count": 26
           }
         ]
       },
@@ -773,6 +777,10 @@
           {
             "checked_at": "2026-12-06T11:45:51Z",
             "user_count": 6
+          },
+          {
+            "checked_at": "2026-12-06T11:50:49Z",
+            "user_count": 4
           }
         ]
       },
@@ -1484,40 +1492,44 @@
     },
     "epi35016": {
       "name": "EPI.くれの🪑🤍",
-      "active_session": {
-        "started_at": "2026-12-06T11:11:16Z",
-        "viewer_samples": [
-          {
-            "checked_at": "2026-12-06T11:11:16Z",
-            "user_count": 6
-          },
-          {
-            "checked_at": "2026-12-06T11:16:19Z",
-            "user_count": 12
-          },
-          {
-            "checked_at": "2026-12-06T11:21:20Z",
-            "user_count": 7
-          },
-          {
-            "checked_at": "2026-12-06T11:26:13Z",
-            "user_count": 8
-          },
-          {
-            "checked_at": "2026-12-06T11:31:25Z",
-            "user_count": 7
-          },
-          {
-            "checked_at": "2026-12-06T11:36:11Z",
-            "user_count": 6
-          },
-          {
-            "checked_at": "2026-12-06T11:41:21Z",
-            "user_count": 7
-          }
-        ]
-      },
-      "sessions": []
+      "active_session": null,
+      "sessions": [
+        {
+          "started_at": "2026-12-06T11:11:16Z",
+          "ended_at": "2026-12-06T11:51:18Z",
+          "duration_seconds": 2402,
+          "viewer_samples": [
+            {
+              "checked_at": "2026-12-06T11:11:16Z",
+              "user_count": 6
+            },
+            {
+              "checked_at": "2026-12-06T11:16:19Z",
+              "user_count": 12
+            },
+            {
+              "checked_at": "2026-12-06T11:21:20Z",
+              "user_count": 7
+            },
+            {
+              "checked_at": "2026-12-06T11:26:13Z",
+              "user_count": 8
+            },
+            {
+              "checked_at": "2026-12-06T11:31:25Z",
+              "user_count": 7
+            },
+            {
+              "checked_at": "2026-12-06T11:36:11Z",
+              "user_count": 6
+            },
+            {
+              "checked_at": "2026-12-06T11:41:21Z",
+              "user_count": 7
+            }
+          ]
+        }
+      ]
     },
     "shion8033": {
       "name": "EPI.うたね🦥🎤",
@@ -2112,6 +2124,10 @@
           {
             "checked_at": "2026-12-06T11:41:35Z",
             "user_count": 4
+          },
+          {
+            "checked_at": "2026-12-06T11:51:33Z",
+            "user_count": 5
           }
         ]
       },
