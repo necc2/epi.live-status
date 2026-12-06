@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-06T12:31:54Z",
+  "updated_at": "2026-12-06T12:36:37Z",
   "creators": {
     "epi.kurusu": {
       "name": "EPI.来栖みお🐾",
@@ -491,6 +491,10 @@
           {
             "checked_at": "2026-12-06T12:31:03Z",
             "user_count": 15
+          },
+          {
+            "checked_at": "2026-12-06T12:35:39Z",
+            "user_count": 18
           }
         ]
       },
@@ -1412,7 +1416,15 @@
     },
     "shirosaki_toon2": {
       "name": "EPI.とおんせん(仮)",
-      "active_session": null,
+      "active_session": {
+        "started_at": "2026-12-06T12:36:07Z",
+        "viewer_samples": [
+          {
+            "checked_at": "2026-12-06T12:36:07Z",
+            "user_count": 2
+          }
+        ]
+      },
       "sessions": []
     },
     "akamoringo": {
@@ -2273,6 +2285,10 @@
           {
             "checked_at": "2026-12-06T12:26:37Z",
             "user_count": 32
+          },
+          {
+            "checked_at": "2026-12-06T12:36:35Z",
+            "user_count": 22
           }
         ]
       },
