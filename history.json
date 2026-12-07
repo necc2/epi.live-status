@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-07T11:55:32Z",
+  "updated_at": "2026-12-07T11:58:30Z",
   "creators": {
     "epi.kurusu": {
       "name": "EPI.来栖みお🐾",
@@ -37,6 +37,10 @@
           {
             "checked_at": "2026-12-07T11:54:26Z",
             "user_count": 14
+          },
+          {
+            "checked_at": "2026-12-07T11:57:25Z",
+            "user_count": 11
           }
         ]
       },
@@ -2941,6 +2945,10 @@
           {
             "checked_at": "2026-12-07T11:55:11Z",
             "user_count": 4
+          },
+          {
+            "checked_at": "2026-12-07T11:58:09Z",
+            "user_count": 5
           }
         ]
       },
@@ -4359,7 +4367,15 @@
     },
     "epilogue.1.0": {
       "name": "EPILOGUE -1.0",
-      "active_session": null,
+      "active_session": {
+        "started_at": "2026-12-07T11:58:28Z",
+        "viewer_samples": [
+          {
+            "checked_at": "2026-12-07T11:58:28Z",
+            "user_count": 2
+          }
+        ]
+      },
       "sessions": [
         {
           "started_at": "2026-12-05T12:02:05Z",
@@ -4647,7 +4663,15 @@
     },
     "page.1843": {
       "name": "Page.1",
-      "active_session": null,
+      "active_session": {
+        "started_at": "2026-12-07T11:58:30Z",
+        "viewer_samples": [
+          {
+            "checked_at": "2026-12-07T11:58:30Z",
+            "user_count": 6
+          }
+        ]
+      },
       "sessions": [
         {
           "started_at": "2026-12-05T12:02:07Z",
