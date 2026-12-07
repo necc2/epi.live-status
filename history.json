@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-07T13:04:46Z",
+  "updated_at": "2026-12-07T13:07:33Z",
   "creators": {
     "epi.kurusu": {
       "name": "EPI.来栖みお🐾",
@@ -1588,7 +1588,15 @@
     },
     "natsukiotowa": {
       "name": "EPI.菜月さん(仮)",
-      "active_session": null,
+      "active_session": {
+        "started_at": "2026-12-07T13:06:41Z",
+        "viewer_samples": [
+          {
+            "checked_at": "2026-12-07T13:06:41Z",
+            "user_count": 1
+          }
+        ]
+      },
       "sessions": [
         {
           "started_at": "2026-12-05T15:50:54Z",
@@ -4554,6 +4562,10 @@
           {
             "checked_at": "2026-12-07T13:04:43Z",
             "user_count": 15
+          },
+          {
+            "checked_at": "2026-12-07T13:07:30Z",
+            "user_count": 14
           }
         ]
       },
@@ -4938,6 +4950,10 @@
           {
             "checked_at": "2026-12-07T13:04:46Z",
             "user_count": 25
+          },
+          {
+            "checked_at": "2026-12-07T13:07:33Z",
+            "user_count": 27
           }
         ]
       },
