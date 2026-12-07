@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-07T06:11:42Z",
+  "updated_at": "2026-12-07T06:16:41Z",
   "creators": {
     "epi.kurusu": {
       "name": "EPI.来栖みお🐾",
@@ -123,6 +123,10 @@
           {
             "checked_at": "2026-12-07T06:10:44Z",
             "user_count": 9
+          },
+          {
+            "checked_at": "2026-12-07T06:15:41Z",
+            "user_count": 10
           }
         ]
       },
@@ -2595,7 +2599,15 @@
     },
     "shion8033": {
       "name": "EPI.うたね🦥🎤",
-      "active_session": null,
+      "active_session": {
+        "started_at": "2026-12-07T06:16:20Z",
+        "viewer_samples": [
+          {
+            "checked_at": "2026-12-07T06:16:20Z",
+            "user_count": 2
+          }
+        ]
+      },
       "sessions": [
         {
           "started_at": "2026-12-05T11:06:14Z",
@@ -3438,6 +3450,10 @@
           {
             "checked_at": "2026-12-07T06:11:35Z",
             "user_count": 5
+          },
+          {
+            "checked_at": "2026-12-07T06:16:33Z",
+            "user_count": 4
           }
         ]
       },
