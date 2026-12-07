@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-07T11:36:38Z",
+  "updated_at": "2026-12-07T11:40:47Z",
   "creators": {
     "epi.kurusu": {
       "name": "EPI.来栖みお🐾",
@@ -12,6 +12,10 @@
           },
           {
             "checked_at": "2026-12-07T11:35:34Z",
+            "user_count": 11
+          },
+          {
+            "checked_at": "2026-12-07T11:39:42Z",
             "user_count": 11
           }
         ]
@@ -493,6 +497,10 @@
           {
             "checked_at": "2026-12-07T11:35:40Z",
             "user_count": 8
+          },
+          {
+            "checked_at": "2026-12-07T11:39:49Z",
+            "user_count": 11
           }
         ]
       },
@@ -766,55 +774,7 @@
     },
     "yukichan_816": {
       "name": "EPI.ゆうきさん(仮)",
-      "active_session": {
-        "started_at": "2026-12-07T10:45:48Z",
-        "viewer_samples": [
-          {
-            "checked_at": "2026-12-07T10:45:48Z",
-            "user_count": 5
-          },
-          {
-            "checked_at": "2026-12-07T10:50:48Z",
-            "user_count": 13
-          },
-          {
-            "checked_at": "2026-12-07T10:55:43Z",
-            "user_count": 10
-          },
-          {
-            "checked_at": "2026-12-07T11:01:06Z",
-            "user_count": 13
-          },
-          {
-            "checked_at": "2026-12-07T11:05:43Z",
-            "user_count": 13
-          },
-          {
-            "checked_at": "2026-12-07T11:10:46Z",
-            "user_count": 14
-          },
-          {
-            "checked_at": "2026-12-07T11:15:44Z",
-            "user_count": 15
-          },
-          {
-            "checked_at": "2026-12-07T11:20:50Z",
-            "user_count": 14
-          },
-          {
-            "checked_at": "2026-12-07T11:25:42Z",
-            "user_count": 19
-          },
-          {
-            "checked_at": "2026-12-07T11:31:00Z",
-            "user_count": 18
-          },
-          {
-            "checked_at": "2026-12-07T11:35:43Z",
-            "user_count": 12
-          }
-        ]
-      },
+      "active_session": null,
       "sessions": [
         {
           "started_at": "2026-12-05T12:15:49Z",
@@ -1246,6 +1206,57 @@
             {
               "checked_at": "2026-12-07T01:30:57Z",
               "user_count": 18
+            }
+          ]
+        },
+        {
+          "started_at": "2026-12-07T10:45:48Z",
+          "ended_at": "2026-12-07T11:39:51Z",
+          "duration_seconds": 3243,
+          "viewer_samples": [
+            {
+              "checked_at": "2026-12-07T10:45:48Z",
+              "user_count": 5
+            },
+            {
+              "checked_at": "2026-12-07T10:50:48Z",
+              "user_count": 13
+            },
+            {
+              "checked_at": "2026-12-07T10:55:43Z",
+              "user_count": 10
+            },
+            {
+              "checked_at": "2026-12-07T11:01:06Z",
+              "user_count": 13
+            },
+            {
+              "checked_at": "2026-12-07T11:05:43Z",
+              "user_count": 13
+            },
+            {
+              "checked_at": "2026-12-07T11:10:46Z",
+              "user_count": 14
+            },
+            {
+              "checked_at": "2026-12-07T11:15:44Z",
+              "user_count": 15
+            },
+            {
+              "checked_at": "2026-12-07T11:20:50Z",
+              "user_count": 14
+            },
+            {
+              "checked_at": "2026-12-07T11:25:42Z",
+              "user_count": 19
+            },
+            {
+              "checked_at": "2026-12-07T11:31:00Z",
+              "user_count": 18
+            },
+            {
+              "checked_at": "2026-12-07T11:35:43Z",
+              "user_count": 12
             }
           ]
         }
@@ -2867,6 +2878,10 @@
           {
             "checked_at": "2026-12-07T11:36:17Z",
             "user_count": 6
+          },
+          {
+            "checked_at": "2026-12-07T11:40:26Z",
+            "user_count": 5
           }
         ]
       },
