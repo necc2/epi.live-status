@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-07T10:41:44Z",
+  "updated_at": "2026-12-07T10:46:42Z",
   "creators": {
     "epi.kurusu": {
       "name": "EPI.来栖みお🐾",
@@ -12,6 +12,10 @@
           },
           {
             "checked_at": "2026-12-07T10:40:36Z",
+            "user_count": 9
+          },
+          {
+            "checked_at": "2026-12-07T10:45:39Z",
             "user_count": 9
           }
         ]
@@ -107,6 +111,10 @@
           {
             "checked_at": "2026-12-07T10:40:40Z",
             "user_count": 12
+          },
+          {
+            "checked_at": "2026-12-07T10:45:44Z",
+            "user_count": 11
           }
         ]
       },
@@ -675,7 +683,15 @@
     },
     "yukichan_816": {
       "name": "EPI.ゆうきさん(仮)",
-      "active_session": null,
+      "active_session": {
+        "started_at": "2026-12-07T10:45:48Z",
+        "viewer_samples": [
+          {
+            "checked_at": "2026-12-07T10:45:48Z",
+            "user_count": 5
+          }
+        ]
+      },
       "sessions": [
         {
           "started_at": "2026-12-05T12:15:49Z",
@@ -3412,6 +3428,10 @@
           {
             "checked_at": "2026-12-07T10:41:32Z",
             "user_count": 2
+          },
+          {
+            "checked_at": "2026-12-07T10:46:34Z",
+            "user_count": 3
           }
         ]
       },
