@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-08T15:10:35Z",
+  "updated_at": "2026-12-08T15:13:35Z",
   "creators": {
     "epi.kurusu": {
       "name": "EPI.来栖みお🐾",
@@ -2218,7 +2218,15 @@
     },
     "epi.ramu": {
       "name": "EPI.らむ🏹💘",
-      "active_session": null,
+      "active_session": {
+        "started_at": "2026-12-08T15:12:40Z",
+        "viewer_samples": [
+          {
+            "checked_at": "2026-12-08T15:12:40Z",
+            "user_count": 3
+          }
+        ]
+      },
       "sessions": []
     },
     "epi..momo": {
@@ -2505,6 +2513,10 @@
           },
           {
             "checked_at": "2026-12-08T15:09:44Z",
+            "user_count": 2
+          },
+          {
+            "checked_at": "2026-12-08T15:12:45Z",
             "user_count": 2
           }
         ]
@@ -5170,6 +5182,10 @@
           {
             "checked_at": "2026-12-08T15:10:12Z",
             "user_count": 5
+          },
+          {
+            "checked_at": "2026-12-08T15:13:12Z",
+            "user_count": 6
           }
         ]
       },
