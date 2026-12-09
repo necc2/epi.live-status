@@ -1,4 +1,3 @@
-
 const STATUS_URL = "./status.json";
 const HISTORY_URL = "./history.json";
 
@@ -64,12 +63,41 @@ function getSessionDuration(session) {
   return 0;
 }
 
+// 固定メンバーIDを優先して履歴を取得
+function getCreatorHistoryRecord(creator) {
+  if (!creator) return null;
+
+  const records = historyData.creators || {};
+
+  // 新しい固定ID形式を優先
+  if (creator.member_id && records[creator.member_id]) {
+    return records[creator.member_id];
+  }
+
+  // 旧形式の履歴にも対応
+  const usernames = [
+    creator.username,
+    ...(creator.previous_usernames || [])
+  ];
+
+  for (const username of usernames) {
+    if (username && records[username]) {
+      return records[username];
+    }
+  }
+
+  return null;
+}
+
 function render() {
   const q = document.getElementById("search").value.trim().toLowerCase();
 
   const filtered = creators.filter(c =>
     String(c.name || "").toLowerCase().includes(q) ||
-    String(c.username || "").toLowerCase().includes(q)
+    String(c.username || "").toLowerCase().includes(q) ||
+    (c.previous_usernames || []).some(username =>
+      String(username || "").toLowerCase().includes(q)
+    )
   );
 
   const rank = { LIVE: 0, OFFLINE: 1, UNKNOWN: 2 };
@@ -130,7 +158,7 @@ function render() {
         <span class="state state-${status}">${labels[status]}</span>
         <div class="checked">最終確認：${escapeHtml(checked)}</div>
       </div>
-    </article>`;     
+    </article>`;
   }).join("");
 }
 
@@ -188,7 +216,7 @@ function showDetailPage(username) {
 function getFilteredSessions() {
   if (!selectedCreator) return [];
 
-  const record = historyData.creators?.[selectedCreator.username];
+  const record = getCreatorHistoryRecord(selectedCreator);
 
   if (!record || !Array.isArray(record.sessions)) return [];
 
@@ -302,7 +330,7 @@ function renderViewerChart(sessions) {
       hour: "2-digit",
       minute: "2-digit"
     });
-  
+
   const line = points.map((point, index) =>
     `${index === 0 ? "M" : "L"} ${point.x} ${point.y}`
   ).join(" ");
@@ -312,11 +340,17 @@ function renderViewerChart(sessions) {
   ).join("");
 
   const firstTime = new Date(samples[0].checked_at)
-    .toLocaleTimeString("ja-JP", {hour:"2-digit", minute:"2-digit"});
+    .toLocaleTimeString("ja-JP", {
+      hour: "2-digit",
+      minute: "2-digit"
+    });
 
   const lastTime = new Date(samples[samples.length - 1].checked_at)
-    .toLocaleTimeString("ja-JP", {hour:"2-digit", minute:"2-digit"});
-　
+    .toLocaleTimeString("ja-JP", {
+      hour: "2-digit",
+      minute: "2-digit"
+    });
+
   element.innerHTML = `
     <svg viewBox="0 0 ${width} ${height}" width="100%">
       <g stroke="currentColor" opacity="0.15">
@@ -333,18 +367,17 @@ function renderViewerChart(sessions) {
         <text x="2" y="${bottom}">0人</text>
         <text x="${left}" y="145">${firstTime}</text>
         <text
-         x="${maxPoint.x}"
-         y="158"
-         text-anchor="middle"
-         fill="#2697e8"
-         font-weight="bold"
-　　　　　　　>最大 ${maxTime}</text>
+          x="${maxPoint.x}"
+          y="158"
+          text-anchor="middle"
+          fill="#2697e8"
+          font-weight="bold"
+        >最大 ${maxTime}</text>
         <text x="${right}" y="145" text-anchor="end">${lastTime}</text>
       </g>
     </svg>
   `;
 }
-
 
 function renderViewerSessionList(sessions) {
   const list = document.getElementById("viewer-session-list");
@@ -430,9 +463,7 @@ function renderViewerSessionList(sessions) {
   };
 }
 
-
 function renderAnalytics() {
-    
   if (!selectedCreator) return;
 
   const sessions = getFilteredSessions();
@@ -559,7 +590,7 @@ function renderAnalytics() {
     }).join("");
   }
 
-  const record = historyData.creators?.[selectedCreator.username];
+  const record = getCreatorHistoryRecord(selectedCreator);
 
   const updated = historyData.updated_at
     ? new Date(historyData.updated_at).toLocaleString("ja-JP")
@@ -616,6 +647,9 @@ async function loadData(showMessage = true) {
 
     if (selectedCreator) {
       const latestCreator = creators.find(
+        c => c.member_id &&
+          c.member_id === selectedCreator.member_id
+      ) || creators.find(
         c => c.username === selectedCreator.username
       );
 
