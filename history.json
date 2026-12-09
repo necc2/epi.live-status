@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-09T09:28:26Z",
+  "updated_at": "2026-12-09T09:31:53Z",
   "creators": {
     "epi.kurusu": {
       "name": "EPI.来栖みお🐾",
@@ -99,7 +99,15 @@
     },
     "dahlia35230": {
       "name": "EPI.Dahlia🪐🩰",
-      "active_session": null,
+      "active_session": {
+        "started_at": "2026-12-09T09:30:55Z",
+        "viewer_samples": [
+          {
+            "checked_at": "2026-12-09T09:30:55Z",
+            "user_count": 2
+          }
+        ]
+      },
       "sessions": [
         {
           "started_at": "2026-12-05T11:35:39Z",
@@ -1683,6 +1691,10 @@
           {
             "checked_at": "2026-12-09T09:27:29Z",
             "user_count": 19
+          },
+          {
+            "checked_at": "2026-12-09T09:31:01Z",
+            "user_count": 21
           }
         ]
       },
@@ -6807,6 +6819,10 @@
           {
             "checked_at": "2026-12-09T09:28:01Z",
             "user_count": 5
+          },
+          {
+            "checked_at": "2026-12-09T09:31:29Z",
+            "user_count": 3
           }
         ]
       },
@@ -9131,6 +9147,10 @@
           {
             "checked_at": "2026-12-09T09:28:18Z",
             "user_count": 3
+          },
+          {
+            "checked_at": "2026-12-09T09:31:46Z",
+            "user_count": 4
           }
         ]
       },
