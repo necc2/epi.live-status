@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-09T15:49:37Z",
+  "updated_at": "2026-12-09T15:54:03Z",
   "creators": {
     "EPI001": {
       "member_id": "EPI001",
@@ -348,6 +348,10 @@
           {
             "checked_at": "2026-12-09T15:48:32Z",
             "user_count": 8
+          },
+          {
+            "checked_at": "2026-12-09T15:53:00Z",
+            "user_count": 6
           }
         ]
       },
@@ -1335,7 +1339,7 @@
     },
     "EPI004": {
       "member_id": "EPI004",
-      "name": "EPI.もなさん(仮)",
+      "name": "EPI.Mona",
       "active_session": null,
       "sessions": [
         {
@@ -1935,7 +1939,7 @@
     },
     "EPI005": {
       "member_id": "EPI005",
-      "name": "EPI.ゆうきさん(仮)",
+      "name": "EPI.ゆうきちゃん🦍🍼❤️‍🔥",
       "active_session": null,
       "sessions": [
         {
@@ -3540,6 +3544,10 @@
           {
             "checked_at": "2026-12-09T15:48:41Z",
             "user_count": 8
+          },
+          {
+            "checked_at": "2026-12-09T15:53:09Z",
+            "user_count": 8
           }
         ]
       },
@@ -3942,7 +3950,7 @@
     },
     "EPI008": {
       "member_id": "EPI008",
-      "name": "EPI.菜月さん(仮)",
+      "name": "EPI.菜月🤲🔮",
       "active_session": null,
       "sessions": [
         {
@@ -5160,7 +5168,7 @@
     },
     "EPI010": {
       "member_id": "EPI010",
-      "name": "EPI.Riseさん(仮)",
+      "name": "EPI.Rise",
       "active_session": null,
       "sessions": [
         {
@@ -7457,6 +7465,10 @@
           {
             "checked_at": "2026-12-09T15:49:08Z",
             "user_count": 5
+          },
+          {
+            "checked_at": "2026-12-09T15:53:34Z",
+            "user_count": 5
           }
         ]
       },
@@ -8144,6 +8156,10 @@
           },
           {
             "checked_at": "2026-12-09T15:49:12Z",
+            "user_count": 5
+          },
+          {
+            "checked_at": "2026-12-09T15:53:39Z",
             "user_count": 5
           }
         ]
@@ -10068,6 +10084,10 @@
           },
           {
             "checked_at": "2026-12-09T15:49:28Z",
+            "user_count": 4
+          },
+          {
+            "checked_at": "2026-12-09T15:53:54Z",
             "user_count": 4
           }
         ]
