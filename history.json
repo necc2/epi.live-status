@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-09T00:10:26Z",
+  "updated_at": "2026-12-09T00:13:32Z",
   "creators": {
     "epi.kurusu": {
       "name": "EPI.来栖みお🐾",
@@ -1576,6 +1576,10 @@
           {
             "checked_at": "2026-12-09T00:09:31Z",
             "user_count": 17
+          },
+          {
+            "checked_at": "2026-12-09T00:12:37Z",
+            "user_count": 18
           }
         ]
       },
@@ -7702,7 +7706,15 @@
     },
     "noconocononco": {
       "name": "EPI.のこのこのんこ🍙⭐️",
-      "active_session": null,
+      "active_session": {
+        "started_at": "2026-12-09T00:13:19Z",
+        "viewer_samples": [
+          {
+            "checked_at": "2026-12-09T00:13:19Z",
+            "user_count": 0
+          }
+        ]
+      },
       "sessions": [
         {
           "started_at": "2026-12-07T23:01:47Z",
@@ -8140,6 +8152,10 @@
           {
             "checked_at": "2026-12-09T00:10:18Z",
             "user_count": 6
+          },
+          {
+            "checked_at": "2026-12-09T00:13:24Z",
+            "user_count": 5
           }
         ]
       },
