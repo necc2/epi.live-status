@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-09T04:43:30Z",
+  "updated_at": "2026-12-09T04:46:41Z",
   "creators": {
     "epi.kurusu": {
       "name": "EPI.来栖みお🐾",
@@ -7270,15 +7270,7 @@
     },
     "amaya.hasunose": {
       "name": "EPI.あまや🐸🥼",
-      "active_session": {
-        "started_at": "2026-12-09T04:43:11Z",
-        "viewer_samples": [
-          {
-            "checked_at": "2026-12-09T04:43:11Z",
-            "user_count": 1
-          }
-        ]
-      },
+      "active_session": null,
       "sessions": [
         {
           "started_at": "2026-12-05T15:21:25Z",
@@ -7404,6 +7396,17 @@
             {
               "checked_at": "2026-12-05T17:46:22Z",
               "user_count": 4
+            }
+          ]
+        },
+        {
+          "started_at": "2026-12-09T04:43:11Z",
+          "ended_at": "2026-12-09T04:46:23Z",
+          "duration_seconds": 192,
+          "viewer_samples": [
+            {
+              "checked_at": "2026-12-09T04:43:11Z",
+              "user_count": 1
             }
           ]
         }
