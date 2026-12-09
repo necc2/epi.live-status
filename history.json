@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-09T15:28:38Z",
+  "updated_at": "2026-12-09T15:32:44Z",
   "creators": {
     "epi.kurusu": {
       "name": "EPI.来栖みお🐾",
@@ -321,6 +321,10 @@
           {
             "checked_at": "2026-12-09T15:27:35Z",
             "user_count": 6
+          },
+          {
+            "checked_at": "2026-12-09T15:31:41Z",
+            "user_count": 5
           }
         ]
       },
@@ -3484,6 +3488,10 @@
           },
           {
             "checked_at": "2026-12-09T15:27:44Z",
+            "user_count": 6
+          },
+          {
+            "checked_at": "2026-12-09T15:31:50Z",
             "user_count": 6
           }
         ]
@@ -7363,8 +7371,16 @@
       ]
     },
     "akamoringo": {
-      "name": "EPI.あかもりさん(仮)",
-      "active_session": null,
+      "name": "EPI. あかもりちゃん🍎🌳",
+      "active_session": {
+        "started_at": "2026-12-09T15:32:15Z",
+        "viewer_samples": [
+          {
+            "checked_at": "2026-12-09T15:32:15Z",
+            "user_count": 5
+          }
+        ]
+      },
       "sessions": [
         {
           "started_at": "2026-12-07T15:13:06Z",
@@ -7484,7 +7500,7 @@
       ]
     },
     "tokichan80": {
-      "name": "EPI.月音🌙(仮)",
+      "name": "EPI.月音🌙.*",
       "active_session": null,
       "sessions": [
         {
@@ -8024,6 +8040,10 @@
           {
             "checked_at": "2026-12-09T15:28:14Z",
             "user_count": 7
+          },
+          {
+            "checked_at": "2026-12-09T15:32:21Z",
+            "user_count": 6
           }
         ]
       },
@@ -9886,7 +9906,7 @@
       "sessions": []
     },
     "mahiro.n.0408": {
-      "name": "EPI.堕天使こあさん(仮)",
+      "name": "｡❀ EPI.堕天使こあ ⋆🌙·̩͙⋆",
       "active_session": {
         "started_at": "2026-12-09T15:04:40Z",
         "viewer_samples": [
@@ -9920,6 +9940,10 @@
           },
           {
             "checked_at": "2026-12-09T15:28:29Z",
+            "user_count": 4
+          },
+          {
+            "checked_at": "2026-12-09T15:32:35Z",
             "user_count": 4
           }
         ]
@@ -14243,6 +14267,11 @@
           ]
         }
       ]
+    },
+    "namakemono0709": {
+      "name": "EPI.うたね🦥🎤",
+      "active_session": null,
+      "sessions": []
     }
   }
 }
