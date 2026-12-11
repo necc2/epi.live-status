@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-11T11:52:39Z",
+  "updated_at": "2026-12-11T11:55:40Z",
   "creators": {
     "EPI001": {
       "member_id": "EPI001",
@@ -11401,43 +11401,7 @@
     "EPI021": {
       "member_id": "EPI021",
       "name": "EPI.くれの🪑🤍",
-      "active_session": {
-        "started_at": "2026-12-11T11:22:09Z",
-        "viewer_samples": [
-          {
-            "checked_at": "2026-12-11T11:22:09Z",
-            "user_count": 4
-          },
-          {
-            "checked_at": "2026-12-11T11:28:11Z",
-            "user_count": 5
-          },
-          {
-            "checked_at": "2026-12-11T11:34:22Z",
-            "user_count": 6
-          },
-          {
-            "checked_at": "2026-12-11T11:40:07Z",
-            "user_count": 6
-          },
-          {
-            "checked_at": "2026-12-11T11:43:09Z",
-            "user_count": 5
-          },
-          {
-            "checked_at": "2026-12-11T11:46:25Z",
-            "user_count": 6
-          },
-          {
-            "checked_at": "2026-12-11T11:49:08Z",
-            "user_count": 6
-          },
-          {
-            "checked_at": "2026-12-11T11:52:16Z",
-            "user_count": 8
-          }
-        ]
-      },
+      "active_session": null,
       "sessions": [
         {
           "started_at": "2026-12-06T11:11:16Z",
@@ -11859,6 +11823,45 @@
             {
               "checked_at": "2026-12-09T16:10:11Z",
               "user_count": 7
+            }
+          ]
+        },
+        {
+          "started_at": "2026-12-11T11:22:09Z",
+          "ended_at": "2026-12-11T11:55:16Z",
+          "duration_seconds": 1987,
+          "viewer_samples": [
+            {
+              "checked_at": "2026-12-11T11:22:09Z",
+              "user_count": 4
+            },
+            {
+              "checked_at": "2026-12-11T11:28:11Z",
+              "user_count": 5
+            },
+            {
+              "checked_at": "2026-12-11T11:34:22Z",
+              "user_count": 6
+            },
+            {
+              "checked_at": "2026-12-11T11:40:07Z",
+              "user_count": 6
+            },
+            {
+              "checked_at": "2026-12-11T11:43:09Z",
+              "user_count": 5
+            },
+            {
+              "checked_at": "2026-12-11T11:46:25Z",
+              "user_count": 6
+            },
+            {
+              "checked_at": "2026-12-11T11:49:08Z",
+              "user_count": 6
+            },
+            {
+              "checked_at": "2026-12-11T11:52:16Z",
+              "user_count": 8
             }
           ]
         }
