@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-12T11:55:29Z",
+  "updated_at": "2026-12-12T11:58:33Z",
   "creators": {
     "EPI001": {
       "member_id": "EPI001",
@@ -21730,7 +21730,15 @@
     "EPI031": {
       "member_id": "EPI031",
       "name": "EPILOGUE -1.0",
-      "active_session": null,
+      "active_session": {
+        "started_at": "2026-12-12T11:58:31Z",
+        "viewer_samples": [
+          {
+            "checked_at": "2026-12-12T11:58:31Z",
+            "user_count": 5
+          }
+        ]
+      },
       "sessions": [
         {
           "started_at": "2026-12-05T12:02:05Z",
@@ -23289,7 +23297,15 @@
     "EPI032": {
       "member_id": "EPI032",
       "name": "Page.1",
-      "active_session": null,
+      "active_session": {
+        "started_at": "2026-12-12T11:58:33Z",
+        "viewer_samples": [
+          {
+            "checked_at": "2026-12-12T11:58:33Z",
+            "user_count": 8
+          }
+        ]
+      },
       "sessions": [
         {
           "started_at": "2026-12-05T12:02:07Z",
