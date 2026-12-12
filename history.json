@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-12T15:58:37Z",
+  "updated_at": "2026-12-12T16:02:06Z",
   "creators": {
     "EPI001": {
       "member_id": "EPI001",
@@ -510,6 +510,10 @@
           {
             "checked_at": "2026-12-12T15:57:39Z",
             "user_count": 11
+          },
+          {
+            "checked_at": "2026-12-12T16:01:02Z",
+            "user_count": 7
           }
         ]
       },
@@ -3065,6 +3069,10 @@
           {
             "checked_at": "2026-12-12T15:57:42Z",
             "user_count": 10
+          },
+          {
+            "checked_at": "2026-12-12T16:01:04Z",
+            "user_count": 8
           }
         ]
       },
@@ -8800,6 +8808,10 @@
           {
             "checked_at": "2026-12-12T15:57:53Z",
             "user_count": 2
+          },
+          {
+            "checked_at": "2026-12-12T16:01:15Z",
+            "user_count": 2
           }
         ]
       },
@@ -10952,6 +10964,10 @@
           {
             "checked_at": "2026-12-12T15:58:04Z",
             "user_count": 6
+          },
+          {
+            "checked_at": "2026-12-12T16:01:26Z",
+            "user_count": 4
           }
         ]
       },
@@ -11992,6 +12008,10 @@
           },
           {
             "checked_at": "2026-12-12T15:58:06Z",
+            "user_count": 2
+          },
+          {
+            "checked_at": "2026-12-12T16:01:29Z",
             "user_count": 2
           }
         ]
@@ -14541,6 +14561,10 @@
           {
             "checked_at": "2026-12-12T15:55:13Z",
             "user_count": 5
+          },
+          {
+            "checked_at": "2026-12-12T16:01:42Z",
+            "user_count": 5
           }
         ]
       },
@@ -16437,7 +16461,15 @@
     "EPI023": {
       "member_id": "EPI023",
       "name": "EPI.あまや🐸🥼",
-      "active_session": null,
+      "active_session": {
+        "started_at": "2026-12-12T16:01:47Z",
+        "viewer_samples": [
+          {
+            "checked_at": "2026-12-12T16:01:47Z",
+            "user_count": 0
+          }
+        ]
+      },
       "sessions": [
         {
           "started_at": "2026-12-05T15:21:25Z",
