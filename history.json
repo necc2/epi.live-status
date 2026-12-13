@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-13T09:34:34Z",
+  "updated_at": "2026-12-13T09:37:31Z",
   "creators": {
     "EPI001": {
       "member_id": "EPI001",
@@ -6917,6 +6917,10 @@
           {
             "checked_at": "2026-12-13T09:33:42Z",
             "user_count": 3
+          },
+          {
+            "checked_at": "2026-12-13T09:36:42Z",
+            "user_count": 3
           }
         ]
       },
@@ -10210,7 +10214,12 @@
       "name": "EPI.Riseさん(仮)",
       "active_session": {
         "started_at": "2026-12-13T09:33:49Z",
-        "viewer_samples": []
+        "viewer_samples": [
+          {
+            "checked_at": "2026-12-13T09:36:48Z",
+            "user_count": 1
+          }
+        ]
       },
       "sessions": [
         {
@@ -10499,10 +10508,7 @@
     "EPI011": {
       "member_id": "EPI011",
       "name": "EPI.香守 笑凛🪻🦋🎶",
-      "active_session": {
-        "started_at": "2026-12-13T08:31:09Z",
-        "viewer_samples": []
-      },
+      "active_session": null,
       "sessions": [
         {
           "started_at": "2026-12-07T12:31:13Z",
@@ -10562,6 +10568,12 @@
           "started_at": "2026-12-12T06:01:18Z",
           "ended_at": "2026-12-12T07:06:50Z",
           "duration_seconds": 3932,
+          "viewer_samples": []
+        },
+        {
+          "started_at": "2026-12-13T08:31:09Z",
+          "ended_at": "2026-12-13T09:36:50Z",
+          "duration_seconds": 3941,
           "viewer_samples": []
         }
       ]
