@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-13T11:22:30Z",
+  "updated_at": "2026-12-13T11:25:34Z",
   "creators": {
     "EPI001": {
       "member_id": "EPI001",
@@ -542,6 +542,10 @@
           {
             "checked_at": "2026-12-13T11:21:29Z",
             "user_count": 11
+          },
+          {
+            "checked_at": "2026-12-13T11:24:32Z",
+            "user_count": 9
           }
         ]
       },
@@ -4545,6 +4549,10 @@
           {
             "checked_at": "2026-12-13T11:21:34Z",
             "user_count": 13
+          },
+          {
+            "checked_at": "2026-12-13T11:24:36Z",
+            "user_count": 12
           }
         ]
       },
@@ -7193,6 +7201,10 @@
           {
             "checked_at": "2026-12-13T11:21:39Z",
             "user_count": 2
+          },
+          {
+            "checked_at": "2026-12-13T11:24:41Z",
+            "user_count": 4
           }
         ]
       },
@@ -10585,6 +10597,10 @@
           },
           {
             "checked_at": "2026-12-13T11:21:46Z",
+            "user_count": 4
+          },
+          {
+            "checked_at": "2026-12-13T11:24:48Z",
             "user_count": 4
           }
         ]
@@ -16784,7 +16800,15 @@
     "EPI021": {
       "member_id": "EPI021",
       "name": "EPI.くれの🪑🤍",
-      "active_session": null,
+      "active_session": {
+        "started_at": "2026-12-13T11:25:11Z",
+        "viewer_samples": [
+          {
+            "checked_at": "2026-12-13T11:25:11Z",
+            "user_count": 1
+          }
+        ]
+      },
       "sessions": [
         {
           "started_at": "2026-12-06T11:11:16Z",
@@ -17672,6 +17696,10 @@
           {
             "checked_at": "2026-12-13T11:22:10Z",
             "user_count": 4
+          },
+          {
+            "checked_at": "2026-12-13T11:25:14Z",
+            "user_count": 5
           }
         ]
       },
