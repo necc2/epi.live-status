@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-14T16:28:33Z",
+  "updated_at": "2026-12-14T16:31:56Z",
   "creators": {
     "EPI001": {
       "member_id": "EPI001",
@@ -105,6 +105,10 @@
           },
           {
             "checked_at": "2026-12-14T16:27:26Z",
+            "user_count": 11
+          },
+          {
+            "checked_at": "2026-12-14T16:30:50Z",
             "user_count": 11
           }
         ]
@@ -1400,6 +1404,10 @@
           {
             "checked_at": "2026-12-14T16:27:31Z",
             "user_count": 9
+          },
+          {
+            "checked_at": "2026-12-14T16:30:54Z",
+            "user_count": 7
           }
         ]
       },
@@ -18880,6 +18888,10 @@
           {
             "checked_at": "2026-12-14T16:28:05Z",
             "user_count": 5
+          },
+          {
+            "checked_at": "2026-12-14T16:31:28Z",
+            "user_count": 3
           }
         ]
       },
@@ -23062,6 +23074,10 @@
           },
           {
             "checked_at": "2026-12-14T16:28:14Z",
+            "user_count": 0
+          },
+          {
+            "checked_at": "2026-12-14T16:31:37Z",
             "user_count": 0
           }
         ]
