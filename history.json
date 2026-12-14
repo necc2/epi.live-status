@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-14T08:01:56Z",
+  "updated_at": "2026-12-14T08:04:33Z",
   "creators": {
     "EPI001": {
       "member_id": "EPI001",
@@ -10535,6 +10535,10 @@
           {
             "checked_at": "2026-12-14T08:01:15Z",
             "user_count": 1
+          },
+          {
+            "checked_at": "2026-12-14T08:03:47Z",
+            "user_count": 0
           }
         ]
       },
