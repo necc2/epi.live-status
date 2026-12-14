@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-14T13:13:38Z",
+  "updated_at": "2026-12-14T13:16:52Z",
   "creators": {
     "EPI001": {
       "member_id": "EPI001",
@@ -13279,7 +13279,10 @@
     "EPI011": {
       "member_id": "EPI011",
       "name": "EPI.香守 笑凛🪻🦋🎶",
-      "active_session": null,
+      "active_session": {
+        "started_at": "2026-12-14T13:16:06Z",
+        "viewer_samples": []
+      },
       "sessions": [
         {
           "started_at": "2026-12-07T12:31:13Z",
@@ -28767,6 +28770,10 @@
           {
             "checked_at": "2026-12-14T13:13:35Z",
             "user_count": 29
+          },
+          {
+            "checked_at": "2026-12-14T13:16:49Z",
+            "user_count": 23
           }
         ]
       },
@@ -30904,6 +30911,10 @@
           {
             "checked_at": "2026-12-14T13:13:38Z",
             "user_count": 39
+          },
+          {
+            "checked_at": "2026-12-14T13:16:52Z",
+            "user_count": 32
           }
         ]
       },
