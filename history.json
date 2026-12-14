@@ -1,10 +1,18 @@
 {
-  "updated_at": "2026-12-14T10:32:09Z",
+  "updated_at": "2026-12-14T10:34:43Z",
   "creators": {
     "EPI001": {
       "member_id": "EPI001",
       "name": "EPI.来栖みお🐾",
-      "active_session": null,
+      "active_session": {
+        "started_at": "2026-12-14T10:33:38Z",
+        "viewer_samples": [
+          {
+            "checked_at": "2026-12-14T10:33:38Z",
+            "user_count": 4
+          }
+        ]
+      },
       "sessions": [
         {
           "started_at": "2026-12-07T10:30:49Z",
@@ -385,6 +393,10 @@
           {
             "checked_at": "2026-12-14T10:31:04Z",
             "user_count": 8
+          },
+          {
+            "checked_at": "2026-12-14T10:33:40Z",
+            "user_count": 9
           }
         ]
       },
@@ -867,6 +879,10 @@
           {
             "checked_at": "2026-12-14T10:31:07Z",
             "user_count": 3
+          },
+          {
+            "checked_at": "2026-12-14T10:33:43Z",
+            "user_count": 5
           }
         ]
       },
@@ -4122,6 +4138,10 @@
           {
             "checked_at": "2026-12-14T10:31:10Z",
             "user_count": 9
+          },
+          {
+            "checked_at": "2026-12-14T10:33:45Z",
+            "user_count": 8
           }
         ]
       },
@@ -5534,6 +5554,10 @@
           {
             "checked_at": "2026-12-14T10:31:12Z",
             "user_count": 17
+          },
+          {
+            "checked_at": "2026-12-14T10:33:48Z",
+            "user_count": 14
           }
         ]
       },
@@ -12193,6 +12217,10 @@
           {
             "checked_at": "2026-12-14T10:31:23Z",
             "user_count": 2
+          },
+          {
+            "checked_at": "2026-12-14T10:33:59Z",
+            "user_count": 1
           }
         ]
       },
