@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-14T08:34:29Z",
+  "updated_at": "2026-12-14T08:37:33Z",
   "creators": {
     "EPI001": {
       "member_id": "EPI001",
@@ -5273,6 +5273,10 @@
         "viewer_samples": [
           {
             "checked_at": "2026-12-14T08:33:33Z",
+            "user_count": 1
+          },
+          {
+            "checked_at": "2026-12-14T08:36:38Z",
             "user_count": 1
           }
         ]
@@ -10601,6 +10605,10 @@
           },
           {
             "checked_at": "2026-12-14T08:33:42Z",
+            "user_count": 3
+          },
+          {
+            "checked_at": "2026-12-14T08:36:47Z",
             "user_count": 3
           }
         ]
