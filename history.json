@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T15:28:39Z",
+  "updated_at": "2026-12-16T15:32:06Z",
   "creators": {
     "EPI001": {
       "member_id": "EPI001",
@@ -873,6 +873,10 @@
           {
             "checked_at": "2026-12-16T15:27:33Z",
             "user_count": 3
+          },
+          {
+            "checked_at": "2026-12-16T15:31:01Z",
+            "user_count": 5
           }
         ]
       },
@@ -1728,6 +1732,10 @@
           {
             "checked_at": "2026-12-16T15:27:36Z",
             "user_count": 4
+          },
+          {
+            "checked_at": "2026-12-16T15:31:03Z",
+            "user_count": 5
           }
         ]
       },
@@ -5792,6 +5800,10 @@
           {
             "checked_at": "2026-12-16T15:27:39Z",
             "user_count": 3
+          },
+          {
+            "checked_at": "2026-12-16T15:31:06Z",
+            "user_count": 2
           }
         ]
       },
@@ -7940,6 +7952,10 @@
           {
             "checked_at": "2026-12-16T15:27:41Z",
             "user_count": 17
+          },
+          {
+            "checked_at": "2026-12-16T15:31:09Z",
+            "user_count": 18
           }
         ]
       },
@@ -11311,6 +11327,10 @@
           {
             "checked_at": "2026-12-16T15:27:46Z",
             "user_count": 3
+          },
+          {
+            "checked_at": "2026-12-16T15:31:13Z",
+            "user_count": 4
           }
         ]
       },
@@ -25022,6 +25042,10 @@
           {
             "checked_at": "2026-12-16T15:28:17Z",
             "user_count": 6
+          },
+          {
+            "checked_at": "2026-12-16T15:31:43Z",
+            "user_count": 5
           }
         ]
       },
@@ -30115,10 +30139,7 @@
     "EPI028": {
       "member_id": "EPI028",
       "name": "｡❀ EPI.堕天使こあ ⋆🌙·̩͙⋆",
-      "active_session": {
-        "started_at": "2026-12-16T14:28:57Z",
-        "viewer_samples": []
-      },
+      "active_session": null,
       "sessions": [
         {
           "started_at": "2026-12-05T15:16:29Z",
@@ -34709,6 +34730,12 @@
           "ended_at": "2026-12-16T14:19:39Z",
           "duration_seconds": 367,
           "viewer_samples": []
+        },
+        {
+          "started_at": "2026-12-16T14:28:57Z",
+          "ended_at": "2026-12-16T15:31:57Z",
+          "duration_seconds": 3780,
+          "viewer_samples": []
         }
       ]
     },
@@ -35028,6 +35055,10 @@
           },
           {
             "checked_at": "2026-12-16T15:28:37Z",
+            "user_count": 3
+          },
+          {
+            "checked_at": "2026-12-16T15:32:04Z",
             "user_count": 3
           }
         ]
