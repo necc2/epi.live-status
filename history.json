@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T14:10:46Z",
+  "updated_at": "2026-12-16T14:13:40Z",
   "creators": {
     "EPI001": {
       "member_id": "EPI001",
@@ -7764,6 +7764,10 @@
           {
             "checked_at": "2026-12-16T14:09:45Z",
             "user_count": 27
+          },
+          {
+            "checked_at": "2026-12-16T14:12:37Z",
+            "user_count": 25
           }
         ]
       },
@@ -12065,6 +12069,10 @@
           {
             "checked_at": "2026-12-16T14:09:52Z",
             "user_count": 4
+          },
+          {
+            "checked_at": "2026-12-16T14:12:44Z",
+            "user_count": 3
           }
         ]
       },
@@ -19552,6 +19560,10 @@
           {
             "checked_at": "2026-12-16T14:10:07Z",
             "user_count": 4
+          },
+          {
+            "checked_at": "2026-12-16T14:12:59Z",
+            "user_count": 6
           }
         ]
       },
@@ -22938,6 +22950,10 @@
           {
             "checked_at": "2026-12-16T14:10:19Z",
             "user_count": 0
+          },
+          {
+            "checked_at": "2026-12-16T14:13:10Z",
+            "user_count": 1
           }
         ]
       },
@@ -24600,6 +24616,10 @@
           },
           {
             "checked_at": "2026-12-16T14:10:22Z",
+            "user_count": 4
+          },
+          {
+            "checked_at": "2026-12-16T14:13:13Z",
             "user_count": 4
           }
         ]
@@ -29694,7 +29714,10 @@
     "EPI028": {
       "member_id": "EPI028",
       "name": "｡❀ EPI.堕天使こあ ⋆🌙·̩͙⋆",
-      "active_session": null,
+      "active_session": {
+        "started_at": "2026-12-16T14:13:32Z",
+        "viewer_samples": []
+      },
       "sessions": [
         {
           "started_at": "2026-12-05T15:16:29Z",
@@ -34514,6 +34537,10 @@
           },
           {
             "checked_at": "2026-12-16T14:10:44Z",
+            "user_count": 18
+          },
+          {
+            "checked_at": "2026-12-16T14:13:38Z",
             "user_count": 18
           }
         ]
