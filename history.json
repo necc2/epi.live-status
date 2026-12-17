@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T00:55:30Z",
+  "updated_at": "2026-12-17T00:58:33Z",
   "creators": {
     "EPI001": {
       "member_id": "EPI001",
@@ -1973,6 +1973,10 @@
           },
           {
             "checked_at": "2026-12-17T00:54:31Z",
+            "user_count": 7
+          },
+          {
+            "checked_at": "2026-12-17T00:57:34Z",
             "user_count": 7
           }
         ]
@@ -8311,6 +8315,10 @@
           },
           {
             "checked_at": "2026-12-17T00:54:35Z",
+            "user_count": 11
+          },
+          {
+            "checked_at": "2026-12-17T00:57:38Z",
             "user_count": 11
           }
         ]
@@ -31308,35 +31316,7 @@
     "EPI028": {
       "member_id": "EPI028",
       "name": "｡❀ EPI.堕天使こあ ⋆🌙·̩͙⋆",
-      "active_session": {
-        "started_at": "2026-12-17T00:40:34Z",
-        "viewer_samples": [
-          {
-            "checked_at": "2026-12-17T00:40:34Z",
-            "user_count": 4
-          },
-          {
-            "checked_at": "2026-12-17T00:43:28Z",
-            "user_count": 4
-          },
-          {
-            "checked_at": "2026-12-17T00:46:37Z",
-            "user_count": 3
-          },
-          {
-            "checked_at": "2026-12-17T00:49:24Z",
-            "user_count": 4
-          },
-          {
-            "checked_at": "2026-12-17T00:52:24Z",
-            "user_count": 4
-          },
-          {
-            "checked_at": "2026-12-17T00:55:22Z",
-            "user_count": 2
-          }
-        ]
-      },
+      "active_session": null,
       "sessions": [
         {
           "started_at": "2026-12-05T15:16:29Z",
@@ -35933,6 +35913,37 @@
           "ended_at": "2026-12-16T15:31:57Z",
           "duration_seconds": 3780,
           "viewer_samples": []
+        },
+        {
+          "started_at": "2026-12-17T00:40:34Z",
+          "ended_at": "2026-12-17T00:58:24Z",
+          "duration_seconds": 1070,
+          "viewer_samples": [
+            {
+              "checked_at": "2026-12-17T00:40:34Z",
+              "user_count": 4
+            },
+            {
+              "checked_at": "2026-12-17T00:43:28Z",
+              "user_count": 4
+            },
+            {
+              "checked_at": "2026-12-17T00:46:37Z",
+              "user_count": 3
+            },
+            {
+              "checked_at": "2026-12-17T00:49:24Z",
+              "user_count": 4
+            },
+            {
+              "checked_at": "2026-12-17T00:52:24Z",
+              "user_count": 4
+            },
+            {
+              "checked_at": "2026-12-17T00:55:22Z",
+              "user_count": 2
+            }
+          ]
         }
       ]
     },
