@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T16:20:26Z",
+  "updated_at": "2026-12-17T16:23:11Z",
   "creators": {
     "EPI001": {
       "member_id": "EPI001",
@@ -6569,6 +6569,10 @@
           {
             "checked_at": "2026-12-17T16:19:27Z",
             "user_count": 11
+          },
+          {
+            "checked_at": "2026-12-17T16:22:11Z",
+            "user_count": 9
           }
         ]
       },
@@ -19860,6 +19864,10 @@
           {
             "checked_at": "2026-12-17T16:19:47Z",
             "user_count": 7
+          },
+          {
+            "checked_at": "2026-12-17T16:22:33Z",
+            "user_count": 8
           }
         ]
       },
@@ -24200,6 +24208,10 @@
           {
             "checked_at": "2026-12-17T16:19:54Z",
             "user_count": 0
+          },
+          {
+            "checked_at": "2026-12-17T16:22:40Z",
+            "user_count": 1
           }
         ]
       },
@@ -30014,7 +30026,15 @@
     "EPI023": {
       "member_id": "EPI023",
       "name": "EPI.あまや🐸🥼",
-      "active_session": null,
+      "active_session": {
+        "started_at": "2026-12-17T16:22:52Z",
+        "viewer_samples": [
+          {
+            "checked_at": "2026-12-17T16:22:52Z",
+            "user_count": 0
+          }
+        ]
+      },
       "sessions": [
         {
           "started_at": "2026-12-05T15:21:25Z",
@@ -30920,6 +30940,10 @@
           {
             "checked_at": "2026-12-17T16:20:11Z",
             "user_count": 6
+          },
+          {
+            "checked_at": "2026-12-17T16:22:57Z",
+            "user_count": 7
           }
         ]
       },
@@ -32384,10 +32408,7 @@
     "EPI028": {
       "member_id": "EPI028",
       "name": "｡❀ EPI.堕天使こあ ⋆🌙·̩͙⋆",
-      "active_session": {
-        "started_at": "2026-12-17T15:22:23Z",
-        "viewer_samples": []
-      },
+      "active_session": null,
       "sessions": [
         {
           "started_at": "2026-12-05T15:16:29Z",
@@ -37026,6 +37047,12 @@
           "started_at": "2026-12-17T08:58:18Z",
           "ended_at": "2026-12-17T11:10:19Z",
           "duration_seconds": 7921,
+          "viewer_samples": []
+        },
+        {
+          "started_at": "2026-12-17T15:22:23Z",
+          "ended_at": "2026-12-17T16:23:03Z",
+          "duration_seconds": 3640,
           "viewer_samples": []
         }
       ]
