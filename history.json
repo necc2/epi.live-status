@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T11:07:32Z",
+  "updated_at": "2026-12-17T11:10:27Z",
   "creators": {
     "EPI001": {
       "member_id": "EPI001",
@@ -908,6 +908,10 @@
           {
             "checked_at": "2026-12-17T11:06:29Z",
             "user_count": 8
+          },
+          {
+            "checked_at": "2026-12-17T11:09:25Z",
+            "user_count": 11
           }
         ]
       },
@@ -12360,6 +12364,10 @@
           {
             "checked_at": "2026-12-17T11:06:40Z",
             "user_count": 7
+          },
+          {
+            "checked_at": "2026-12-17T11:09:36Z",
+            "user_count": 9
           }
         ]
       },
@@ -21755,6 +21763,10 @@
           {
             "checked_at": "2026-12-17T11:06:59Z",
             "user_count": 2
+          },
+          {
+            "checked_at": "2026-12-17T11:09:55Z",
+            "user_count": 3
           }
         ]
       },
@@ -31661,10 +31673,7 @@
     "EPI028": {
       "member_id": "EPI028",
       "name": "｡❀ EPI.堕天使こあ ⋆🌙·̩͙⋆",
-      "active_session": {
-        "started_at": "2026-12-17T08:58:18Z",
-        "viewer_samples": []
-      },
+      "active_session": null,
       "sessions": [
         {
           "started_at": "2026-12-05T15:16:29Z",
@@ -36297,6 +36306,12 @@
           "started_at": "2026-12-17T04:25:26Z",
           "ended_at": "2026-12-17T07:19:20Z",
           "duration_seconds": 10434,
+          "viewer_samples": []
+        },
+        {
+          "started_at": "2026-12-17T08:58:18Z",
+          "ended_at": "2026-12-17T11:10:19Z",
+          "duration_seconds": 7921,
           "viewer_samples": []
         }
       ]
