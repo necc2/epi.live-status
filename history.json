@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T15:29:30Z",
+  "updated_at": "2026-12-17T15:32:32Z",
   "creators": {
     "EPI001": {
       "member_id": "EPI001",
@@ -6505,6 +6505,10 @@
           {
             "checked_at": "2026-12-17T15:28:32Z",
             "user_count": 8
+          },
+          {
+            "checked_at": "2026-12-17T15:31:30Z",
+            "user_count": 9
           }
         ]
       },
@@ -19732,6 +19736,10 @@
           {
             "checked_at": "2026-12-17T15:28:53Z",
             "user_count": 4
+          },
+          {
+            "checked_at": "2026-12-17T15:31:53Z",
+            "user_count": 4
           }
         ]
       },
@@ -24088,6 +24096,10 @@
           {
             "checked_at": "2026-12-17T15:28:59Z",
             "user_count": 4
+          },
+          {
+            "checked_at": "2026-12-17T15:31:59Z",
+            "user_count": 6
           }
         ]
       },
@@ -24477,6 +24489,10 @@
           {
             "checked_at": "2026-12-17T15:29:03Z",
             "user_count": 4
+          },
+          {
+            "checked_at": "2026-12-17T15:32:04Z",
+            "user_count": 2
           }
         ]
       },
@@ -36823,15 +36839,7 @@
     "EPI031": {
       "member_id": "EPI031",
       "name": "EPILOGUE -1.0",
-      "active_session": {
-        "started_at": "2026-12-17T15:29:28Z",
-        "viewer_samples": [
-          {
-            "checked_at": "2026-12-17T15:29:28Z",
-            "user_count": 0
-          }
-        ]
-      },
+      "active_session": null,
       "sessions": [
         {
           "started_at": "2026-12-05T12:02:05Z",
@@ -39924,6 +39932,17 @@
             {
               "checked_at": "2026-12-17T15:13:32Z",
               "user_count": 19
+            }
+          ]
+        },
+        {
+          "started_at": "2026-12-17T15:29:28Z",
+          "ended_at": "2026-12-17T15:32:30Z",
+          "duration_seconds": 182,
+          "viewer_samples": [
+            {
+              "checked_at": "2026-12-17T15:29:28Z",
+              "user_count": 0
             }
           ]
         }
