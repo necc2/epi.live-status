@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T06:32:14Z",
+  "updated_at": "2026-12-18T06:34:57Z",
   "creators": {
     "EPI001": {
       "member_id": "EPI001",
@@ -38315,7 +38315,12 @@
       "name": "EPILOGUE -1.0",
       "active_session": {
         "started_at": "2026-12-18T06:32:12Z",
-        "viewer_samples": []
+        "viewer_samples": [
+          {
+            "checked_at": "2026-12-18T06:34:55Z",
+            "user_count": 0
+          }
+        ]
       },
       "sessions": [
         {
