@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T07:07:33Z",
+  "updated_at": "2026-12-19T07:10:49Z",
   "creators": {
     "EPI001": {
       "member_id": "EPI001",
@@ -21848,7 +21848,15 @@
     "EPI014": {
       "member_id": "EPI014",
       "name": "🩷EPI.ちゆ🩵",
-      "active_session": null,
+      "active_session": {
+        "started_at": "2026-12-19T07:10:13Z",
+        "viewer_samples": [
+          {
+            "checked_at": "2026-12-19T07:10:13Z",
+            "user_count": 0
+          }
+        ]
+      },
       "sessions": [
         {
           "started_at": "2026-12-05T16:01:27Z",
