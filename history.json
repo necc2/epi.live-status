@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T15:25:42Z",
+  "updated_at": "2026-12-19T15:28:39Z",
   "creators": {
     "EPI001": {
       "member_id": "EPI001",
@@ -29,6 +29,10 @@
           },
           {
             "checked_at": "2026-12-19T15:24:34Z",
+            "user_count": 8
+          },
+          {
+            "checked_at": "2026-12-19T15:27:31Z",
             "user_count": 8
           }
         ]
@@ -2082,6 +2086,10 @@
           {
             "checked_at": "2026-12-19T15:24:38Z",
             "user_count": 3
+          },
+          {
+            "checked_at": "2026-12-19T15:27:35Z",
+            "user_count": 2
           }
         ]
       },
@@ -7416,7 +7424,15 @@
     "EPI004": {
       "member_id": "EPI004",
       "name": "EPI.Mona",
-      "active_session": null,
+      "active_session": {
+        "started_at": "2026-12-19T15:27:38Z",
+        "viewer_samples": [
+          {
+            "checked_at": "2026-12-19T15:27:38Z",
+            "user_count": 5
+          }
+        ]
+      },
       "sessions": [
         {
           "started_at": "2026-12-05T15:10:55Z",
@@ -9646,6 +9662,10 @@
           },
           {
             "checked_at": "2026-12-19T15:24:43Z",
+            "user_count": 5
+          },
+          {
+            "checked_at": "2026-12-19T15:27:40Z",
             "user_count": 5
           }
         ]
@@ -14322,6 +14342,10 @@
           {
             "checked_at": "2026-12-19T15:24:48Z",
             "user_count": 6
+          },
+          {
+            "checked_at": "2026-12-19T15:27:45Z",
+            "user_count": 7
           }
         ]
       },
@@ -20519,6 +20543,10 @@
           {
             "checked_at": "2026-12-19T15:24:57Z",
             "user_count": 4
+          },
+          {
+            "checked_at": "2026-12-19T15:27:54Z",
+            "user_count": 4
           }
         ]
       },
@@ -22647,6 +22675,10 @@
           },
           {
             "checked_at": "2026-12-19T15:25:04Z",
+            "user_count": 4
+          },
+          {
+            "checked_at": "2026-12-19T15:28:00Z",
             "user_count": 4
           }
         ]
@@ -32404,6 +32436,10 @@
           {
             "checked_at": "2026-12-19T15:25:21Z",
             "user_count": 2
+          },
+          {
+            "checked_at": "2026-12-19T15:28:17Z",
+            "user_count": 1
           }
         ]
       },
@@ -34381,6 +34417,10 @@
           {
             "checked_at": "2026-12-19T15:25:24Z",
             "user_count": 4
+          },
+          {
+            "checked_at": "2026-12-19T15:28:20Z",
+            "user_count": 2
           }
         ]
       },
