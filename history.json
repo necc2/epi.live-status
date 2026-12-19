@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T16:52:38Z",
+  "updated_at": "2026-12-19T16:55:39Z",
   "creators": {
     "EPI001": {
       "member_id": "EPI001",
@@ -7624,6 +7624,10 @@
           {
             "checked_at": "2026-12-19T16:51:39Z",
             "user_count": 11
+          },
+          {
+            "checked_at": "2026-12-19T16:54:41Z",
+            "user_count": 10
           }
         ]
       },
@@ -9972,6 +9976,10 @@
           },
           {
             "checked_at": "2026-12-19T16:51:41Z",
+            "user_count": 9
+          },
+          {
+            "checked_at": "2026-12-19T16:54:43Z",
             "user_count": 9
           }
         ]
@@ -14764,6 +14772,10 @@
           {
             "checked_at": "2026-12-19T16:51:46Z",
             "user_count": 8
+          },
+          {
+            "checked_at": "2026-12-19T16:54:48Z",
+            "user_count": 6
           }
         ]
       },
@@ -23229,6 +23241,10 @@
           {
             "checked_at": "2026-12-19T16:52:00Z",
             "user_count": 3
+          },
+          {
+            "checked_at": "2026-12-19T16:55:02Z",
+            "user_count": 4
           }
         ]
       },
@@ -29291,6 +29307,10 @@
           },
           {
             "checked_at": "2026-12-19T16:52:10Z",
+            "user_count": 4
+          },
+          {
+            "checked_at": "2026-12-19T16:55:12Z",
             "user_count": 4
           }
         ]
@@ -36145,15 +36165,7 @@
     "EPI025": {
       "member_id": "EPI025",
       "name": "EPI.瀬戸🐼🎤",
-      "active_session": {
-        "started_at": "2026-12-19T16:52:23Z",
-        "viewer_samples": [
-          {
-            "checked_at": "2026-12-19T16:52:23Z",
-            "user_count": 0
-          }
-        ]
-      },
+      "active_session": null,
       "sessions": [
         {
           "started_at": "2026-12-06T14:26:27Z",
@@ -37187,6 +37199,17 @@
             {
               "checked_at": "2026-12-17T17:04:26Z",
               "user_count": 7
+            }
+          ]
+        },
+        {
+          "started_at": "2026-12-19T16:52:23Z",
+          "ended_at": "2026-12-19T16:55:24Z",
+          "duration_seconds": 181,
+          "viewer_samples": [
+            {
+              "checked_at": "2026-12-19T16:52:23Z",
+              "user_count": 0
             }
           ]
         }
