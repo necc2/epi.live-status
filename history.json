@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T15:25:39Z",
+  "updated_at": "2026-12-23T15:28:32Z",
   "creators": {
     "EPI001": {
       "member_id": "EPI001",
@@ -9244,7 +9244,15 @@
     "EPI004": {
       "member_id": "EPI004",
       "name": "EPI.Mona",
-      "active_session": null,
+      "active_session": {
+        "started_at": "2026-12-23T15:27:33Z",
+        "viewer_samples": [
+          {
+            "checked_at": "2026-12-23T15:27:33Z",
+            "user_count": 4
+          }
+        ]
+      },
       "sessions": [
         {
           "started_at": "2026-12-05T15:10:55Z",
@@ -12761,6 +12769,10 @@
           {
             "checked_at": "2026-12-23T15:24:42Z",
             "user_count": 32
+          },
+          {
+            "checked_at": "2026-12-23T15:27:36Z",
+            "user_count": 21
           }
         ]
       },
