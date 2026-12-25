@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T13:16:52Z",
+  "updated_at": "2026-12-25T13:19:54Z",
   "creators": {
     "EPI001": {
       "member_id": "EPI001",
@@ -23207,7 +23207,15 @@
     "EPI008": {
       "member_id": "EPI008",
       "name": "EPI.菜月🤲🔮",
-      "active_session": null,
+      "active_session": {
+        "started_at": "2026-12-25T13:18:59Z",
+        "viewer_samples": [
+          {
+            "checked_at": "2026-12-25T13:18:59Z",
+            "user_count": 4
+          }
+        ]
+      },
       "sessions": [
         {
           "started_at": "2026-12-05T15:50:54Z",
@@ -41391,15 +41399,7 @@
     "EPI019": {
       "member_id": "EPI019",
       "name": "EPI. あかもりちゃん🍎🌳",
-      "active_session": {
-        "started_at": "2026-12-25T13:16:23Z",
-        "viewer_samples": [
-          {
-            "checked_at": "2026-12-25T13:16:23Z",
-            "user_count": 4
-          }
-        ]
-      },
+      "active_session": null,
       "sessions": [
         {
           "started_at": "2026-12-07T15:13:06Z",
@@ -41994,6 +41994,17 @@
             },
             {
               "checked_at": "2026-12-19T17:43:26Z",
+              "user_count": 4
+            }
+          ]
+        },
+        {
+          "started_at": "2026-12-25T13:16:23Z",
+          "ended_at": "2026-12-25T13:19:23Z",
+          "duration_seconds": 180,
+          "viewer_samples": [
+            {
+              "checked_at": "2026-12-25T13:16:23Z",
               "user_count": 4
             }
           ]
@@ -45887,6 +45898,10 @@
           {
             "checked_at": "2026-12-25T13:16:30Z",
             "user_count": 3
+          },
+          {
+            "checked_at": "2026-12-25T13:19:29Z",
+            "user_count": 6
           }
         ]
       },
@@ -58826,6 +58841,10 @@
           {
             "checked_at": "2026-12-25T13:16:50Z",
             "user_count": 45
+          },
+          {
+            "checked_at": "2026-12-25T13:19:52Z",
+            "user_count": 43
           }
         ]
       },
