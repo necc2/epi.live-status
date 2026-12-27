@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27T11:55:33Z",
+  "updated_at": "2026-12-27T11:58:37Z",
   "creators": {
     "EPI001": {
       "member_id": "EPI001",
@@ -61294,19 +61294,7 @@
     "EPI028": {
       "member_id": "EPI028",
       "name": "｡❀ EPI.堕天使こあ ⋆🌙·̩͙⋆",
-      "active_session": {
-        "started_at": "2026-12-27T11:49:24Z",
-        "viewer_samples": [
-          {
-            "checked_at": "2026-12-27T11:49:24Z",
-            "user_count": 2
-          },
-          {
-            "checked_at": "2026-12-27T11:52:30Z",
-            "user_count": 4
-          }
-        ]
-      },
+      "active_session": null,
       "sessions": [
         {
           "started_at": "2026-12-05T15:16:29Z",
@@ -66578,6 +66566,21 @@
           "ended_at": "2026-12-24T04:10:29Z",
           "duration_seconds": 6823,
           "viewer_samples": []
+        },
+        {
+          "started_at": "2026-12-27T11:49:24Z",
+          "ended_at": "2026-12-27T11:58:28Z",
+          "duration_seconds": 544,
+          "viewer_samples": [
+            {
+              "checked_at": "2026-12-27T11:49:24Z",
+              "user_count": 2
+            },
+            {
+              "checked_at": "2026-12-27T11:52:30Z",
+              "user_count": 4
+            }
+          ]
         }
       ]
     },
@@ -66690,7 +66693,15 @@
     "EPI031": {
       "member_id": "EPI031",
       "name": "EPILOGUE -1.0",
-      "active_session": null,
+      "active_session": {
+        "started_at": "2026-12-27T11:58:35Z",
+        "viewer_samples": [
+          {
+            "checked_at": "2026-12-27T11:58:35Z",
+            "user_count": 5
+          }
+        ]
+      },
       "sessions": [
         {
           "started_at": "2026-12-05T12:02:05Z",
@@ -72235,7 +72246,15 @@
     "EPI032": {
       "member_id": "EPI032",
       "name": "Page.1",
-      "active_session": null,
+      "active_session": {
+        "started_at": "2026-12-27T11:58:37Z",
+        "viewer_samples": [
+          {
+            "checked_at": "2026-12-27T11:58:37Z",
+            "user_count": 6
+          }
+        ]
+      },
       "sessions": [
         {
           "started_at": "2026-12-05T12:02:07Z",
