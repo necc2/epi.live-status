@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28T09:16:54Z",
+  "updated_at": "2026-12-28T09:19:41Z",
   "creators": {
     "EPI001": {
       "member_id": "EPI001",
@@ -2892,6 +2892,10 @@
           },
           {
             "checked_at": "2026-12-28T09:15:53Z",
+            "user_count": 7
+          },
+          {
+            "checked_at": "2026-12-28T09:18:41Z",
             "user_count": 7
           }
         ]
@@ -17240,35 +17244,7 @@
     "EPI005": {
       "member_id": "EPI005",
       "name": "EPI.ゆうきちゃん🦍🍼❤️‍🔥",
-      "active_session": {
-        "started_at": "2026-12-28T08:57:40Z",
-        "viewer_samples": [
-          {
-            "checked_at": "2026-12-28T09:01:18Z",
-            "user_count": 1
-          },
-          {
-            "checked_at": "2026-12-28T09:04:10Z",
-            "user_count": 0
-          },
-          {
-            "checked_at": "2026-12-28T09:07:04Z",
-            "user_count": 1
-          },
-          {
-            "checked_at": "2026-12-28T09:10:08Z",
-            "user_count": 1
-          },
-          {
-            "checked_at": "2026-12-28T09:12:44Z",
-            "user_count": 1
-          },
-          {
-            "checked_at": "2026-12-28T09:15:58Z",
-            "user_count": 1
-          }
-        ]
-      },
+      "active_session": null,
       "sessions": [
         {
           "started_at": "2026-12-05T12:15:49Z",
@@ -24664,6 +24640,37 @@
             {
               "checked_at": "2026-12-28T01:48:38Z",
               "user_count": 15
+            }
+          ]
+        },
+        {
+          "started_at": "2026-12-28T08:57:40Z",
+          "ended_at": "2026-12-28T09:18:45Z",
+          "duration_seconds": 1265,
+          "viewer_samples": [
+            {
+              "checked_at": "2026-12-28T09:01:18Z",
+              "user_count": 1
+            },
+            {
+              "checked_at": "2026-12-28T09:04:10Z",
+              "user_count": 0
+            },
+            {
+              "checked_at": "2026-12-28T09:07:04Z",
+              "user_count": 1
+            },
+            {
+              "checked_at": "2026-12-28T09:10:08Z",
+              "user_count": 1
+            },
+            {
+              "checked_at": "2026-12-28T09:12:44Z",
+              "user_count": 1
+            },
+            {
+              "checked_at": "2026-12-28T09:15:58Z",
+              "user_count": 1
             }
           ]
         }
@@ -50171,6 +50178,10 @@
           {
             "checked_at": "2026-12-28T09:16:28Z",
             "user_count": 10
+          },
+          {
+            "checked_at": "2026-12-28T09:19:17Z",
+            "user_count": 9
           }
         ]
       },
