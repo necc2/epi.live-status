@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T15:52:39Z",
+  "updated_at": "2026-12-31T15:55:38Z",
   "creators": {
     "EPI001": {
       "member_id": "EPI001",
@@ -3033,7 +3033,15 @@
     "EPI003": {
       "member_id": "EPI003",
       "name": "EPI.鈴猫🐈‍⬛💙🔔",
-      "active_session": null,
+      "active_session": {
+        "started_at": "2026-12-31T15:54:36Z",
+        "viewer_samples": [
+          {
+            "checked_at": "2026-12-31T15:54:36Z",
+            "user_count": 5
+          }
+        ]
+      },
       "sessions": [
         {
           "started_at": "2026-12-05T15:05:39Z",
@@ -28340,7 +28348,15 @@
     "EPI007": {
       "member_id": "EPI007",
       "name": "EPI.Momo🦋🎮💎",
-      "active_session": null,
+      "active_session": {
+        "started_at": "2026-12-31T15:54:44Z",
+        "viewer_samples": [
+          {
+            "checked_at": "2026-12-31T15:54:44Z",
+            "user_count": 4
+          }
+        ]
+      },
       "sessions": [
         {
           "started_at": "2026-12-05T08:55:45Z",
@@ -40036,6 +40052,10 @@
           {
             "checked_at": "2026-12-31T15:51:56Z",
             "user_count": 6
+          },
+          {
+            "checked_at": "2026-12-31T15:54:53Z",
+            "user_count": 6
           }
         ]
       },
@@ -43723,6 +43743,10 @@
           },
           {
             "checked_at": "2026-12-31T15:52:02Z",
+            "user_count": 4
+          },
+          {
+            "checked_at": "2026-12-31T15:55:00Z",
             "user_count": 4
           }
         ]
@@ -49711,6 +49735,10 @@
           {
             "checked_at": "2026-12-31T15:52:07Z",
             "user_count": 4
+          },
+          {
+            "checked_at": "2026-12-31T15:55:05Z",
+            "user_count": 5
           }
         ]
       },
@@ -57417,6 +57445,10 @@
           },
           {
             "checked_at": "2026-12-31T15:52:13Z",
+            "user_count": 5
+          },
+          {
+            "checked_at": "2026-12-31T15:55:11Z",
             "user_count": 5
           }
         ]
