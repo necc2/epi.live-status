@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T13:25:35Z",
+  "updated_at": "2027-01-01T13:28:30Z",
   "creators": {
     "EPI001": {
       "member_id": "EPI001",
@@ -190,6 +190,10 @@
           {
             "checked_at": "2027-01-01T13:24:32Z",
             "user_count": 15
+          },
+          {
+            "checked_at": "2027-01-01T13:27:26Z",
+            "user_count": 13
           }
         ]
       },
@@ -3360,15 +3364,7 @@
     "EPI003": {
       "member_id": "EPI003",
       "name": "EPI.鈴猫🐈‍⬛💙🔔",
-      "active_session": {
-        "started_at": "2027-01-01T13:24:36Z",
-        "viewer_samples": [
-          {
-            "checked_at": "2027-01-01T13:24:36Z",
-            "user_count": 0
-          }
-        ]
-      },
+      "active_session": null,
       "sessions": [
         {
           "started_at": "2026-12-05T15:05:39Z",
@@ -13865,6 +13861,17 @@
             {
               "checked_at": "2027-01-01T11:06:33Z",
               "user_count": 5
+            }
+          ]
+        },
+        {
+          "started_at": "2027-01-01T13:24:36Z",
+          "ended_at": "2027-01-01T13:27:31Z",
+          "duration_seconds": 175,
+          "viewer_samples": [
+            {
+              "checked_at": "2027-01-01T13:24:36Z",
+              "user_count": 0
             }
           ]
         }
@@ -41763,6 +41770,10 @@
           {
             "checked_at": "2027-01-01T13:24:52Z",
             "user_count": 4
+          },
+          {
+            "checked_at": "2027-01-01T13:27:47Z",
+            "user_count": 3
           }
         ]
       },
@@ -69290,6 +69301,10 @@
           {
             "checked_at": "2027-01-01T13:25:17Z",
             "user_count": 1
+          },
+          {
+            "checked_at": "2027-01-01T13:28:12Z",
+            "user_count": 1
           }
         ]
       },
@@ -83394,6 +83409,10 @@
           {
             "checked_at": "2027-01-01T13:25:33Z",
             "user_count": 32
+          },
+          {
+            "checked_at": "2027-01-01T13:28:28Z",
+            "user_count": 35
           }
         ]
       },
