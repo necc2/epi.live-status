@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T14:34:33Z",
+  "updated_at": "2027-01-01T14:37:42Z",
   "creators": {
     "EPI001": {
       "member_id": "EPI001",
@@ -281,6 +281,10 @@
           },
           {
             "checked_at": "2027-01-01T14:33:29Z",
+            "user_count": 5
+          },
+          {
+            "checked_at": "2027-01-01T14:36:34Z",
             "user_count": 5
           }
         ]
@@ -3497,6 +3501,10 @@
           },
           {
             "checked_at": "2027-01-01T14:33:33Z",
+            "user_count": 5
+          },
+          {
+            "checked_at": "2027-01-01T14:36:39Z",
             "user_count": 5
           }
         ]
@@ -41998,6 +42006,10 @@
           {
             "checked_at": "2027-01-01T14:33:50Z",
             "user_count": 4
+          },
+          {
+            "checked_at": "2027-01-01T14:36:56Z",
+            "user_count": 4
           }
         ]
       },
@@ -45872,6 +45884,10 @@
           {
             "checked_at": "2027-01-01T14:33:56Z",
             "user_count": 8
+          },
+          {
+            "checked_at": "2027-01-01T14:37:03Z",
+            "user_count": 8
           }
         ]
       },
@@ -49583,6 +49599,10 @@
           {
             "checked_at": "2027-01-01T14:33:59Z",
             "user_count": 5
+          },
+          {
+            "checked_at": "2027-01-01T14:37:06Z",
+            "user_count": 5
           }
         ]
       },
@@ -52172,6 +52192,10 @@
           },
           {
             "checked_at": "2027-01-01T14:34:01Z",
+            "user_count": 3
+          },
+          {
+            "checked_at": "2027-01-01T14:37:08Z",
             "user_count": 3
           }
         ]
@@ -69615,7 +69639,15 @@
     "EPI023": {
       "member_id": "EPI023",
       "name": "EPI.あまや🐸🥼",
-      "active_session": null,
+      "active_session": {
+        "started_at": "2027-01-01T14:37:23Z",
+        "viewer_samples": [
+          {
+            "checked_at": "2027-01-01T14:37:23Z",
+            "user_count": 0
+          }
+        ]
+      },
       "sessions": [
         {
           "started_at": "2026-12-05T15:21:25Z",
@@ -83880,6 +83912,10 @@
           {
             "checked_at": "2027-01-01T14:34:32Z",
             "user_count": 29
+          },
+          {
+            "checked_at": "2027-01-01T14:37:40Z",
+            "user_count": 28
           }
         ]
       },
